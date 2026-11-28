@@ -1,0 +1,34 @@
+From: Billing Department <billing.dept47@gmail.com>
+To: accounts@example.com
+Subject: Invoice Attached - Payment Overdue - Immediate Attention
+Date: Tue, 04 Aug 2026 14:02:10 +0000
+Reply-To: payments-office@invoice-secure.top
+Return-Path: <noreply@invoice-secure.top>
+Message-ID: <inv998877@invoice-secure.top>
+Authentication-Results: mx.example.com; spf=fail smtp.mailfrom=invoice-secure.top; dkim=fail header.d=invoice-secure.top; dmarc=fail
+Content-Type: multipart/mixed; boundary="BOUNDARY123"
+
+--BOUNDARY123
+Content-Type: text/plain; charset="utf-8"
+
+Dear Sir/Madam,
+
+Please find attached the overdue invoice for your immediate review. Payment must be processed within 24 hours to avoid additional late fees and legal action.
+
+Please open the attached document and update your payment information at the link below to confirm the wire transfer:
+
+http://192.168.55.14/invoice-portal/login
+
+For your convenience, we also accept gift card payments. Kindly act now.
+
+Regards,
+Billing Department
+
+--BOUNDARY123
+Content-Type: application/octet-stream; name="Invoice_Overdue_998877.exe"
+Content-Disposition: attachment; filename="Invoice_Overdue_998877.exe"
+Content-Transfer-Encoding: base64
+
+VGhpcyBpcyBhIGZha2UgYXR0YWNobWVudCBmb3IgdGVzdGluZyBwdXJwb3NlcyBvbmx5Lg==
+
+--BOUNDARY123--

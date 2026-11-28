@@ -1,0 +1,34 @@
+======================================================================
+AUTOMATED PHISHING THREAT REPORT
+======================================================================
+Generated: 2026-11-24T13:52:43.118867 UTC
+Source file: gmail_1a20dd08a2047f1d.eml
+
+--- EMAIL METADATA ---
+From: Google <no-reply@accounts.google.com>
+To: sarainspire05@gmail.com
+Subject: Security alert
+SPF: pass | DKIM: pass | DMARC: pass
+URLs found: 3
+Attachments: 0
+
+--- VERDICT ---
+Classification: Legitimate
+Attack type: Unknown
+Risk level: Low
+Final threat score: 14.0/100
+  Rule-based score: 14.0/100
+  Local LLM score:  0.0/100
+  LLM confidence:   0.0%
+Campaign: Not correlated to any known campaign
+
+--- RULE ENGINE FINDINGS ---
+  - Contains 1 phishing-style phrase(s): security alert
+  - Subject line uses urgency/pressure language
+
+--- LOCAL LLM ANALYSIS (Ollama) ---
+Local LLM timed out - using rule-based analysis only.
+
+======================================================================
+End of report
+======================================================================

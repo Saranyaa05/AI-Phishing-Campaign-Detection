@@ -1,0 +1,13 @@
+.git
+.env
+.venv
+venv
+__pycache__
+*.pyc
+app.log
+credentials/
+data/*.db
+data/uploads_temp/*
+data/quarantine/*
+data/reports/*
+tests/

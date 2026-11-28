@@ -1,0 +1,23 @@
+From: Amazon.in <auto-confirm@amazon.in>
+To: ajay.vikram@example.com
+Subject: Your Amazon.in order #402-1234567-8901234 has shipped
+Date: Sat, 08 Aug 2026 06:30:00 +0000
+Reply-To: auto-confirm@amazon.in
+Return-Path: <auto-confirm@amazon.in>
+Message-ID: <order402123@amazon.in>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=amazon.in; dkim=pass header.d=amazon.in; dmarc=pass
+Content-Type: text/plain; charset="utf-8"
+
+Hello Ajay,
+
+Your recent order has shipped and is on its way!
+
+Order #402-1234567-8901234
+Item: USB-C Charging Cable (2m)
+Expected delivery: August 10, 2026
+
+Track your package: https://www.amazon.in/track/402-1234567-8901234
+
+Thank you for shopping with us.
+
+Amazon.in Customer Service

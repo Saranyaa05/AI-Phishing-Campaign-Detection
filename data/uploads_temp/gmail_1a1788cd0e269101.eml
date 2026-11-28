@@ -1,0 +1,966 @@
+Delivered-To: sarainspire05@gmail.com
+Received: by 2002:a17:906:cc4e:b0:c49:97ee:a41c with SMTP id mm14csp718505ejb;
+        Mon, 26 Oct 2026 07:10:56 -0700 (PDT)
+X-Received: by 2002:a05:622a:c15:b0:535:a5fb:6451 with SMTP id d75a77b69052e-5383b625cd1mr107404891cf.75.1793023856684;
+        Mon, 26 Oct 2026 07:10:56 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1793023856; cv=none;
+        d=google.com; s=arc-20260327;
+        b=LIalTYzCvq79a2WBG4XTxWIA+Y+fC6j2pfS0oJ79xufkjb0z+OlkNhCHtDxOETH5ld
+         DKZ7Tmo8rEXnhlaIOWwLpfE6/v+IyMGESXIotFiNB09oPOyVCMN3DJxMIToGmxoFDUme
+         0RjX+9E6/5erko3DZYYJzQWlhT3mYJ+vZc1mt+G+BlaYXu4IYbhuajbmT9LBIwyR5xCn
+         0g//zk5RTyEs30KZBBBa0dMnC1O2GOMeoQ3gRJESOMkmWDyj9BC2s/svf9o6c1otiNz4
+         6VHG6/NAonwLkSXardZbkJPpfsdrIXMzCXQYw8P8SG08brkawcUx3pkS9Tr7UMoUHpyl
+         920g==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=message-id:list-unsubscribe-post:list-unsubscribe:reply-to
+         :feedback-id:to:from:subject:mime-version:date:sender:dkim-signature
+         :dkim-signature;
+        bh=WrQMH+FdsVskdlBxeoOIg5IkASA/1E1wLMhJCMz4PqM=;
+        fh=Sfrzk9d948upzzGIMoG/YNTdzFLwXk6BFbyX5hNHjAE=;
+        b=jCmUdWqzwB74SgpcEXDg189oLjsEz5EQtLG2gQ+iY6r7Lo8oLmGTghNbNJA09x2XQ+
+         OGii3txMCWczaEsArM837An/0NChMJWnyx9/8ffLR/+L2rikTByWt3DW5j4zbkHVMbl0
+         LuwyL2uAN4NeAKhsPd5K9GpDaF3t1JZoS/gSJZOb5p6PMzUADQLSs/n/E1Xkazgb4sSZ
+         uBnz86Ti6ZRn46ulHqGmLrYbB/NK8ARmi0hgSrdWQZDZtzmV5BMrOk09Ufm4llAwCpS+
+         91BCltXAk/R3sGlAOtmWWYXgB2lLFRxKWTseQdDf0Wrk3cMUOqp/StBklgwMkANAcZM9
+         7vOg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@email.claude.com header.s=mailo header.b=SK8q3MYf;
+       dkim=pass header.i=@mailgun.org header.s=mg header.b=MN7KfCIy;
+       spf=pass (google.com: domain of bounce+e80ca7.e2989d-sarainspire05=gmail.com@email.claude.com designates 159.112.240.156 as permitted sender) smtp.mailfrom="bounce+e80ca7.e2989d-sarainspire05=gmail.com@email.claude.com";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=claude.com
+Return-Path: <bounce+e80ca7.e2989d-sarainspire05=gmail.com@email.claude.com>
+Received: from v5156.v5fc25cd0.use4.send.mailgun.net (v5156.v5fc25cd0.use4.send.mailgun.net. [159.112.240.156])
+        by mx.google.com with UTF8SMTPS id d75a77b69052e-538396f867fsi62571471cf.350.2026.10.26.07.10.55
+        for <sarainspire05@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Mon, 26 Oct 2026 07:10:56 -0700 (PDT)
+Received-SPF: pass (google.com: domain of bounce+e80ca7.e2989d-sarainspire05=gmail.com@email.claude.com designates 159.112.240.156 as permitted sender) client-ip=159.112.240.156;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@email.claude.com header.s=mailo header.b=SK8q3MYf;
+       dkim=pass header.i=@mailgun.org header.s=mg header.b=MN7KfCIy;
+       spf=pass (google.com: domain of bounce+e80ca7.e2989d-sarainspire05=gmail.com@email.claude.com designates 159.112.240.156 as permitted sender) smtp.mailfrom="bounce+e80ca7.e2989d-sarainspire05=gmail.com@email.claude.com";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=claude.com
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=email.claude.com; q=dns/txt; s=mailo; t=1793023855; x=1793031055;
+ h=Message-Id: X-Feedback-Id: List-Unsubscribe-Post: List-Unsubscribe: Reply-To: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Date: Sender: Sender: X-Feedback-Id;
+ bh=WrQMH+FdsVskdlBxeoOIg5IkASA/1E1wLMhJCMz4PqM=;
+ b=SK8q3MYfYO6c995TDhsi4odv6Txg+v/3CRel7UTGRIfdsrVrjq1CVRDymTvTGI4ygDWLiifAuWbVB9sZaYzDVYPA/5mE8Af8tWbwI0lgqiidDVyUqTi4/jyCkTZ16xQFJ1tEQRvyq7VAvlVCE9pqNam3fPiUVLmN1p4axtzWoho=
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=mailgun.org; q=dns/txt; s=mg; t=1793023855; x=1793031055;
+ h=Message-Id: X-Feedback-Id: List-Unsubscribe-Post: List-Unsubscribe: Reply-To: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Date: Sender: Sender: X-Feedback-Id;
+ bh=WrQMH+FdsVskdlBxeoOIg5IkASA/1E1wLMhJCMz4PqM=;
+ b=MN7KfCIyfOmwcFQhMjNQRli2suxjoSNTzONraYGXWZQHrI9Rcg2mmkPqwyGjmEObrNtmOnUEPUzQLueuUO8Lc/ZyLesftcCREpT2tWrsy5pODOSTrOFzUJH+FzVo6TIjXIDxuKhkkx3tlK8+GmiFZkmLoGmqxP63BuRfFeBgTuQ=
+X-Mailgun-Sid: WyIzMmNmMiIsInNhcmFpbnNwaXJlMDVAZ21haWwuY29tIiwiZTI5ODlkIl0=
+X-Feedback-Id: no-reply@email.claude.com::688258d9dd7152abd6c51b61:mailgun
+Received: by 7c7f4701dea6f8d6df94b8a4412d6901858e9e4522c2e00597d8983dce400de5 with HTTP
+ id 6adf5f6f0dbe3e925877a461; Mon, 26 Oct 2026 14:10:55 GMT
+X-Mailgun-Sending-Ip-Pool-Name: Primary Iterable Shared
+X-Mailgun-Sending-Ip-Pool: 5f5906e148d17eb79438cb88
+X-Mailgun-Sending-Ip: 159.112.240.156
+Sender: no-reply@email.claude.com
+Date: Mon, 26 Oct 2026 14:10:55 +0000
+Mime-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="d62b276bf330d1b3f74745fe0c3a86bcd5cff5cb03655f23755f99ea7786"
+Subject: Take the free Claude 101 course
+From: Claude Team <no-reply@email.claude.com>
+To: sarainspire05@gmail.com
+Return-Path: bounces@email.claude.com
+X-Campaign-Id: 20312313
+Feedback-Id: 26841302:20312313:109689:iterable
+Reply-To: no-reply@email.claude.com
+List-Unsubscribe: <https://links.iterable.com/s/uh/77IihcjuG94vxY9rI_IzP2-AB4UT1Vq-7T4_PNkAaPBVIurbRhkhRahP2w4OJqsv5zMw7aSQAUjjq_J4iCyjUR-I86uz1v9oYXcrozfmZOlfOky7MyXmSAJFlZBrQvhIJhbk_Im4gX4kZ6z0o3nmfJgaTy-4mKaXP44F03BbSHpt-8WLLCjf_izc2bFqbO89M1OKGN2Gwsyt7x1c/I4YUPKohbHrzCFsPOxh7QiwODQhtFNDk/26>,<mailto:unsubscribe+20312313+26841302@unsubscribe.iterable.com>
+X-Message-Id: 459e5729a82c4fd98a11a3508d3fa2e7
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-Feedback-Id: 26841302:20312313:109689:iterable
+X-Mailgun-Variables: {"metadata":
+ "{\"messageId\":\"459e5729a82c4fd98a11a3508d3fa2e7\",\"templateId\":26841302,\"projectId\":25150,\"campaignId\":20312313,\"recipientUserKey\":\"099f7211-da20-414c-9fb1-5428d68201d0\"}"}
+Message-Id: <20261026141055.1cc2df159e572034@email.claude.com>
+
+--d62b276bf330d1b3f74745fe0c3a86bcd5cff5cb03655f23755f99ea7786
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset="utf-8"
+
+Learn about the features you=E2=80=99re missing out on.  =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=
+=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=
+=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=
+=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=
+=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=
+=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=
+=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=
+=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=
+=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=
+=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=
+=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=
+=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=
+=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=
+=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=
+=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=
+=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=
+=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=
+=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=
+=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=
+=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=
+=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=
+=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=
+=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=
+=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=
+=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=
+=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=
+=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=
+=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=
+=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=
+=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=
+=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=
+=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=
+=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=
+=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=
+=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=
+=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=
+=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=
+=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=
+=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=
+=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=
+=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=
+=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=
+=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =
+=E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=
+=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=
+=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87 =CD=8F =E2=
+=80=87 =CD=8F =E2=80=87 =CD=8F =E2=80=87=20
+=CD=8F=20
+
+
+
+ <https://claude.ai/?#headerLogo>=20
+
+
+ Get more out of Claude for work=20
+
+ <https://academy.claude.com/courses/claude-101?utm_content=3Dimage_link>=
+=20
+
+ Claude isn=E2=80=99t just great at getting answers. It can also help you t=
+hink=20
+through complex problems, take busywork off your plate, and more.
+
+
+ Learn how to do that in Claude 101. It=E2=80=99s a free 30-minute course y=
+ou can take=20
+at your own pace. Go beyond using Claude like a search engine and learn how=
+ to=20
+start using it like a real partner for work.
+
+
+
+Register for free=20
+<https://academy.claude.com/courses/claude-101?utm_content=3Dhero_cta>=20
+
+ What Claude 101 covers:=20
+
+
+
+
+
+ Writing prompts that work=20
+
+
+ Get better answers with better questions, prompts, and more.=20
+
+
+
+
+
+ Organizing your work=20
+
+
+ Create dedicated spaces for your ongoing projects and show Claude your wor=
+k=20
+processes.
+
+
+
+
+
+ Expanding Claude=E2=80=99s abilities=20
+
+
+ Connect your everyday tools to make Claude even more useful and learn how =
+to=20
+do deep research.
+
+
+
+
+
+ Applying it to your real work=20
+
+
+ Explore how people in jobs like yours use Claude daily.=20
+
+
+ Bonus: You get a certificate of completion once you=E2=80=99ve finished th=
+e course.=20
+
+
+
+Start Claude 101=20
+<https://academy.claude.com/courses/claude-101?utm_content=3Dsecondary_cta>=
+=20
+
+
+
+
+ Was this email useful?=20
+
+
+=20
+<https://form.typeform.com/to/Tvcv65tC?utm_content=3Dfeedback_up&#footerSur=
+veyUp>=20
+=20
+<https://form.typeform.com/to/Tvcv65tC?utm_content=3Dfeedback_down&#footerS=
+urveyDown>
+
+ <https://claude.ai/?#footerLogo>=20
+
+ <https://apps.apple.com/us/app/claude-by-anthropic/id6473753684?#footeriOS=
+> =20
+<https://play.google.com/store/apps/details?id=3Dcom.anthropic.claude&#foot=
+erAndroid>
+
+ <https://www.instagram.com/claudeai/?hl=3Den&#footerInstagram> =20
+<https://www.linkedin.com/showcase/claude/?#footerLinkedIn> =20
+<https://x.com/claudeai?#footerX> =20
+<https://www.youtube.com/@anthropic-ai?#footerYoutube>=20
+
+
+
+ Anthropic PBC, 54=E2=80=8C8 M=E2=80=8Ca=E2=80=8Cr=E2=80=8Ck=E2=80=8Ce=E2=
+=80=8Ct S=E2=80=8Ct, PMB 9=E2=80=8C0=E2=80=8C3=E2=80=8C7=E2=80=8C5, Sa=E2=
+=80=8Cn F=E2=80=8Cr=E2=80=8Ca=E2=80=8Cn=E2=80=8Cc=E2=80=8Ci=E2=80=8Cs=E2=80=
+=8Cc=E2=80=8Co,=20
+C=E2=80=8CA 9=E2=80=8C4=E2=80=8C1=E2=80=8C0=E2=80=8C4=20
+
+
+ This email was sent to sarainspire05@gmail.com. To opt out of future email=
+s,=20
+clickunsubscribe=20
+<https://links.email.claude.com/s/u/hSyIwh8LAy48B0kUzf7ECCoLJGQxWJXlNL0muCm=
+IDUD-YeIG-E3MG3Y2UN9uhauYhEi4bfZ-cUDtYAwlnqE59rG_tDb_IsLzdEUXj_n3Xe6G66d3hF=
+G7xrM5wXIb9-sqEf9Po0SrQ-aj8EDJyAOpvCBvZvSBQeAXw2s2pkuYz5rfCQDypziXz91aMJlo1=
+N5sXGyuiRgu_88z5XV4/IO871-OPNjGRWWVqdhl87aVUVOGeJUDY/26#footerUnsub>
+=2E
+
+--d62b276bf330d1b3f74745fe0c3a86bcd5cff5cb03655f23755f99ea7786
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset="utf-8"
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.=
+w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> <html xmlns=3D"http://www.w3=
+=2Eorg/1999/xhtml" xmlns:v=3D"urn:schem=
+as-microsoft-com:vml" xmlns:o=3D"urn:s=
+chemas-microsoft-com:office:office" lang=3D"en" xml:lang=3D"en" style=3D"ma=
+rgin: 0; padding: 0; color-scheme: light dark; supported-color-schemes: lig=
+ht dark;"> <head> <title></title> <meta http-equiv=3D"Content-Type" content=
+=3D"text/html; charset=3DUTF-8"> <meta name=3D"viewport" content=3D"width=
+=3Ddevice-width, initial-scale=3D1"> <meta name=3D"author" content=3D"Anthr=
+opic Email Template"> <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3D=
+edge"> <meta name=3D"format-detection" content=3D"telephone=3Dno, date=3Dno=
+, address=3Dno, email=3Dno"> <meta name=3D"x-apple-disable-message-reformat=
+ting"> <meta name=3D"color-scheme" content=3D"light dark"> <meta name=3D"su=
+pported-color-schemes" content=3D"light dark"> <link rel=3D"icon" type=3D"i=
+mage/png" href=3D"https://cdn.prod.website-files.com/67ce28cfec624e2b733f8a=
+52/681d52619fec35886a7f1a70_favicon.png" sizes=3D"32x32"> <!--[if mso]><sty=
+le>li{text-align:-webkit-match-parent;display:list-item!important;text-inde=
+nt:-1em!important}a{text-decoration:none!important}</style> <xml> <o:Office=
+DocumentSettings> <o:PixelsPerInch>96</o:PixelsPerInch> </o:OfficeDocumentS=
+ettings> </xml><![endif]--> <style>*{margin:0;padding:0}:root{color-scheme:=
+light dark;supported-color-schemes:light dark}body{width:100%;font-family:G=
+eorgia,'Times New Roman',serif;word-wrap:normal;word-spacing:normal}table{m=
+so-table-lspace:0;mso-table-rspace:0}div[style*=3D'margin: 16px 0']{margin:=
+0!important}#MessageViewBody,#MessageWebViewDiv{min-width:100vw;margin:0!im=
+portant;zoom:1!important;width:100%!important}a[x-apple-data-detectors]{col=
+or:inherit!important;text-decoration:none!important;font-size:inherit!impor=
+tant;font-family:inherit!important;font-weight:inherit!important;line-heigh=
+t:inherit!important}#MessageViewBody a{color:inherit!important;font-size:in=
+herit!important;font-family:inherit!important;font-weight:inherit!important=
+;line-height:inherit!important;text-decoration:none!important}u+.body a{col=
+or:inherit;text-decoration:none;font-size:inherit;font-weight:inherit;line-=
+height:inherit}span.MsoHyperlink{color:inherit!important;mso-style-priority=
+:99!important}span.MsoHyperlinkFollowed{color:inherit!important;mso-style-p=
+riority:99!important}@media only screen and (max-width:619px){.full-width{w=
+idth:100%!important}.pd0{padding:0!important}.hide{display:none!important}.=
+expand{display:block!important;width:100%!important}.center{text-align:cent=
+er!important}.left{text-align:left!important}.block,.show{display:block!imp=
+ortant}.container{padding-left:24px!important;padding-right:24px!important}=
+=2Econtainer-header{padding:24px 16px!i=
+mportant}h1{font-size:28px!important;l=
+ine-height:34px!important}h2{font-size:24px!important;line-height:30px!impo=
+rtant}h3{font-size:18px!important;line-height:24px!important}.p0{padding:0!=
+important}.maxWidthFull{max-width:570px!important}.marAuto{margin:0 auto!im=
+portant}.padLR0{padding-left:0!important;padding-right:0!important}.padLR16=
+{padding-left:16px!important;padding-right:16px!important}.padT0{padding-to=
+p:0!important}.pt-8{padding-top:8px!important}.pt-16{padding-top:16px!impor=
+tant}.pt-24{padding-top:24px!important}.pt-36{padding-top:36px!important}.p=
+b-24{padding-bottom:24px!important}.mGap-16{height:16px!important}.mGap-24{=
+height:24px!important}.mGap-36{height:36px!important}}@media(prefers-color-=
+scheme:dark){[data-ogsc] .header,.header{background-color:#262624!important=
+}[data-ogsc] .content,.content,.light-bg-primary{background-color:#262624!i=
+mportant}[data-ogsc] .footer,.footer{background-color:#141414!important}h1,=
+h2,h3,h4,p,a,ol,li{color:#fff!important}[data-ogsc] h1,[data-ogsc] h2,[data=
+-ogsc] h3,[data-ogsc] h4,[data-ogsc] p,[data-ogsc] a,[data-ogsc] ol,[data-o=
+gsc] li{color:#fff!important}.primaryColor{color:#262624!important}[data-og=
+sc] .primaryColor{color:#262624!important}.whiteFont{color:#fff!important}[=
+data-ogsc] .whiteFont{color:#fff!important}.orange{color:#c6613f!important}=
+[data-ogsc] .orange{color:#c6613f!important}.footerCopy{color:#b0aea5!impor=
+tant}[data-ogsc] .footerCopy{color:#b0aea5!important}.dark-logo{display:blo=
+ck!important}[data-ogsc] .dark-logo{display:block!important}.light-logo{dis=
+play:none!important}[data-ogsc] .light-logo{display:none!important}.mainCta=
+{background-color:#faf9f5!important}[data-ogsc] .mainCta{background-color:#=
+faf9f5!important}}</style> <!--[if gte mso 16]><style>.keep-white{mso-style=
+-textfill-type:gradient;mso-style-textfill-fill-gradientfill-stoplist:'0 \#=
+FFFFFF 0 100000\,100000 \#FFFFFF 0 100000';color:#000!important}</style><![=
+endif]--> </head> <body style=3D"width: 100%; font-family: Georgia, 'Times =
+New Roman', serif; word-wrap: normal; word-spacing: normal; background: #ff=
+ffff; margin: 0 auto !important; padding: 0 !important;" class=3D"body"><sp=
+an style=3D"color:transparent;visibility:hidden;display:none;opacity:0;heig=
+ht:0;width:0;font-size:0;">Learn about the features you=E2=80=99re missing =
+out on.</span> <div style=3D"display: none !important; font-size: 1px; line=
+-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden=
+; mso-hide: all; font-family:'Inter', Helvetica, Arial;"> &#8199; &#847; &s=
+hy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; =
+&#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy;=
+ &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#8=
+47; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#=
+8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847;=
+ &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#819=
+9; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &s=
+hy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; =
+&#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy;=
+ &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#8=
+47; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#=
+8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847;=
+ &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#819=
+9; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &s=
+hy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; =
+&#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy;=
+ &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#8=
+47; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#=
+8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847;=
+ &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#819=
+9; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &s=
+hy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; =
+&#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy;=
+ &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#8=
+47; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#=
+8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847;=
+ &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#819=
+9; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &s=
+hy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; =
+&#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy;=
+ &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#8=
+47; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#=
+8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847;=
+ &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#819=
+9; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &s=
+hy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; =
+&#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy;=
+ &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#8=
+47; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#=
+8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847;=
+ &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#819=
+9; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &s=
+hy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; =
+&#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy;=
+ &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#8=
+47; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#=
+8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847;=
+ &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#819=
+9; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &s=
+hy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; =
+&#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy;=
+ &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#8=
+47; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#=
+8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847;=
+ &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#819=
+9; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &s=
+hy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; =
+&#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy;=
+ &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#8=
+47; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#=
+8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847;=
+ &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#819=
+9; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &s=
+hy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; =
+&#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy;=
+ &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#8=
+47; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#=
+8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847;=
+ &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#819=
+9; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &s=
+hy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; =
+&#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy;=
+ &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#8=
+47; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#=
+8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847;=
+ &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#819=
+9; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &s=
+hy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; =
+&#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy;=
+ &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#8=
+47; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#=
+8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847;=
+ &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#819=
+9; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &s=
+hy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; =
+&#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy;=
+ &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#8=
+47; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#=
+8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847;=
+ &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#819=
+9; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &s=
+hy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; =
+&#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy;=
+ &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#8=
+47; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#=
+8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847;=
+ &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#819=
+9; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &s=
+hy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; =
+&#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy;=
+ &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#8=
+47; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#=
+8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847;=
+ &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#819=
+9; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &s=
+hy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; =
+&#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy;=
+ &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#8=
+47; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#=
+8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847;=
+ &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#819=
+9; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &s=
+hy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; =
+&#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy;=
+ &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#8=
+47; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#=
+8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847;=
+ &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#819=
+9; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &s=
+hy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; =
+&#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy;=
+ &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#8=
+47; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#=
+8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847;=
+ &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#8199; &#847; &shy; &#819=
+9; &#847; &shy; </div> <table border=3D"0" cellpadding=3D"0" cellspacing=3D=
+"0" width=3D"100%" style=3D"padding: 0; mso-table-lspace: 0; mso-table-rspa=
+ce: 0; margin: 0 auto !important;"> <tr style=3D"margin: 0; padding: 0;"> <=
+td align=3D"center" valign=3D"top" style=3D"margin: 0; padding: 0;"> <div r=
+ole=3D"article" aria-roledescription=3D"email" aria-label=3D"Email from Ant=
+hropic" lang=3D"en" dir=3D"ltr" style=3D"margin: 0; padding: 0;"> <table ro=
+le=3D"none" cellpadding=3D"0" cellspacing=3D"0" border=3D"0" width=3D"100%"=
+ style=3D"margin: 0; padding: 0; mso-table-lspace: 0; mso-table-rspace: 0;"=
+> <tr style=3D"margin: 0; padding: 0;"> <td align=3D"center" style=3D"margi=
+n: 0; padding: 0;"> <!-- header --> <!-- header --> <table role=3D"none" ce=
+llpadding=3D"0" cellspacing=3D"0" border=3D"0" width=3D"640" style=3D"width=
+: 640px; background-color: #faf9f5;" bgcolor=3D"#faf9f5" class=3D"full-widt=
+h header"> <tr> <td align=3D"center" valign=3D"top" class=3D"container-head=
+er" style=3D"padding: 24px 28px;"> <table width=3D"100%" border=3D"0" cells=
+pacing=3D"0" cellpadding=3D"0" style=3D"width:100%;" role=3D"presentation">=
+ <tr> <td align=3D"left" valign=3D"middle" style=3D"text-align: left;"> <a =
+href=3D"https://links.email.claude.com/a/sc/5u74Z5efy-Hu6zj1CPmNZO3NWVi7W4L=
+DKTRVg2_hMeXNZcJi0XXxSGgQJN4zsmA1vdvq69tn394juCCJoqlq_swO0EzV5OQhoG0TNQQKjS=
+kSfVuRWLbWo8CV0jzi7d6IIjVHuKZ4Yh8Mf4lPhfyf783e5-1pr7Lp0587TZw7EciokBkWO7-Yt=
+rrIIXyXXtno10yCsPaeBd9-_MXMp-0keCNf4QmarGx1FDWYFebV4f6V3_WpP5ZpCA1fSXoVNJkl=
+IAdwL77yeubvnx2zbxudOWsyw_vXSQQsLtrhgYiPKdnP1aneZQI42HLCAfFA00OQYbkXdYaJs7Y=
+Yy2Mh4ReLNFLQmoJxDq28fHxJsX_WHrg_wq2TRgNqKKIh5TSem_VspVBMRo4MteAomfqBZONBmP=
+hzYeqoRW4kQRDsL0WdlGS5Eb14orKxPqDUNK1AxQjYAExtDfmrKngIfJyhmfdp8e_ieJwLs02m0=
+2lj-SplOz9lE59ioSuybw_2Q0Dji6cXmtce6VPlimdyuU8FO4HQGUS2qX24DUgyMg/so58dGgr8=
+0wZG4nqFHaRqIKXKWRqB0EQ/26" target=3D"_blank" style=3D"text-decoration: non=
+e;"> <img src=3D"https://library.iterable.com/3416/25150/1b5e09346e9544b28d=
+f7efb34ed55efa-header_primary.png" alt=3D"Claude" class=3D"light-logo" widt=
+h=3D"144" style=3D"display: block; border: 0; width: 144px; max-width: 144p=
+x;"> <!--[if !mso]><!--> <img src=3D"https://library.iterable.com/3416/2515=
+0/2b022c9fc3a648d8a101a94c9ad3c6de-claude_white-1.png" alt=3D"Claude" class=
+=3D"dark-logo" width=3D"144" style=3D"display: none; border: 0; width: 144p=
+x; max-width: 144px;"> <!--<![endif]--> </a> </td> </tr> </table> </td> </t=
+r> </table> <!-- header --> <!-- header --> <!-- content --> <table role=3D=
+"none" cellpadding=3D"0" cellspacing=3D"0" border=3D"0" width=3D"640" style=
+=3D"margin: 0; padding: 0; mso-table-lspace: 0; mso-table-rspace: 0; width:=
+ 640px; background-color: #faf9f5;" bgcolor=3D"#faf9f5" class=3D"full-width=
+ content"> <tr style=3D"margin: 0; padding: 0;"> <td align=3D"center" valig=
+n=3D"top" class=3D"container" style=3D"margin: 0; padding: 18px 36px 36px;"=
+> <table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" st=
+yle=3D"margin: 0; padding: 0; mso-table-lspace: 0; mso-table-rspace: 0; wid=
+th: 100%;" role=3D"presentation"> <!-- h1 --> <tr style=3D"margin: 0; paddi=
+ng: 0;"> <td align=3D"left" style=3D"margin: 0; padding: 0; text-align: lef=
+t;" valign=3D"top"> <h1 style=3D"padding: 0; margin: 0; font-size: 30px; fo=
+nt-family: Georgia, 'Times New Roman', serif; color: #262624; line-height: =
+36px; font-weight: 500;"> Get more out of Claude for&nbsp;work </h1> </td> =
+</tr> <!-- h1 --> <!-- image --> <tr style=3D"margin: 0; padding: 0;"> <td =
+align=3D"center" valign=3D"top" style=3D"margin: 0; padding: 24px 0 24px 0;=
+"> <a href=3D"https://links.email.claude.com/s/c/G-3Qq56S_734XX-EtxRWIqZ77i=
+CVbjLN0cURGMudByEa3W9ngOWe6E7KD-M8vaO8WyUmrpJYOq5du3Rd5TnzSMa4Vy8QipVV1rslA=
+_wGeaAdIxnbrVAZtnoknL_JvVoNcHSEwVHbFyq0KasTAm6aSknWwR38e0qh31sjuripVPf8AMzA=
+uTMMDRH9J6-cJBmb1VjnXCbWmi3G7JbbKSJVwjQdb56Q3k0vV9XkJ31I6sJUf_erIv8ET279P84=
+B-dZo80P0TVivl2Nekw1V1dJaURh15pflkI3gIa7XfGGOCnx-Czzf8Zq2N0YSmfer5RVLbECsae=
+5Tx1CPsiAZDovtduzOZceV3mQ14SOwlvyOrTPY3iPsU1pYrAvSxXARgQvFYr2o-RaOv5yXWlqAR=
+AquxaRgeyhhi16QFgPy-u5RW4H7TWm0xZXxEfaVchtdJzmHXDF0RvAwQl5h5pbamRWPO7hXLvk1=
+bKUer2KykYW3e4HgcTeMAyVnebBI6uYhcVnNEhIhQP0C4NrGmbVYY5VHhOVuRFCHC9hBTWzMcgJ=
+WlDcWEqgV0cU8sZ_8k575vcZj3Whz5VBfd9VmzldzWqJQYfUFiMAKa1we9JGQEIp6uCu99yoIYK=
+G-5EmYOy3wb2ECM87WJIXgptcH/16_iCixfJxCT9nj40jNi-ZH6kq6-mL9v/26" target=3D"_=
+blank" style=3D"margin: 0; padding: 0; color: inherit; text-decoration: non=
+e;"><img src=3D"https://assets.claude.ai/lifecycle/c95c7217de7bbe3a.png" al=
+t=3D"Register for Claude 101" class=3D"full-width" width=3D"568" style=3D"m=
+argin: 0; padding: 0; display: block; border: 0; width: 568px; max-width: 5=
+68px; border-radius: 20px;"></a> </td> </tr> <!-- image --> <!-- p --> <tr =
+style=3D"margin: 0; padding: 0;"> <td align=3D"left" style=3D"margin: 0; pa=
+dding: 0; text-align: left; padding-top: 12px;" valign=3D"top"> <p style=3D=
+"padding: 0; font-size: 18px; line-height: 24px; font-family: Georgia, 'Tim=
+es New Roman', serif; margin: 0; color: #262624; font-weight: 400;"> Claude=
+ isn&rsquo;t just great at getting answers. It can also help you think thro=
+ugh complex problems, take busywork off your plate, and&nbsp;more. </p> </t=
+d> </tr> <!-- p --> <!-- p --> <tr style=3D"margin: 0; padding: 0;"> <td al=
+ign=3D"left" style=3D"margin: 0; padding: 0; text-align: left; padding-top:=
+ 12px;" valign=3D"top"> <p style=3D"padding: 0; font-size: 18px; line-heigh=
+t: 24px; font-family: Georgia, 'Times New Roman', serif; margin: 0; color: =
+#262624; font-weight: 400;"> Learn how to do that in Claude 101. It&rsquo;s=
+ a free 30-minute course you can take at your own pace. Go beyond using Cla=
+ude like a search engine and learn how to start using it like a real partne=
+r for&nbsp;work. </p> </td> </tr> <!-- p --> <!-- cta --> <tr style=3D"marg=
+in: 0; padding: 0;"> <td align=3D"left" valign=3D"top" style=3D"margin: 0; =
+padding: 0; padding-top: 24px; text-align: left;"> <table role=3D"presentat=
+ion" cellpadding=3D"0" cellspacing=3D"0" border=3D"0" class=3D"mainCta" wid=
+th=3D"145" height=3D"50" style=3D"margin: 0; padding: 0; mso-table-lspace: =
+0; mso-table-rspace: 0; width: 145px; height: 50px; border-radius: 10px; ba=
+ckground: #141413;"> <tr style=3D"margin: 0; padding: 0;"> <td align=3D"cen=
+ter" valign=3D"middle" style=3D"margin: 0; padding: 0;"> <table role=3D"pre=
+sentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"margin=
+: 0; padding: 0; mso-table-lspace: 0; mso-table-rspace: 0; border: 0px;"> <=
+tr style=3D"margin: 0; padding: 0;"> <td align=3D"center" valign=3D"middle"=
+ height=3D"44" style=3D"margin: 0; padding: 0; color: #ffffff; font-family:=
+ 'Helvetica Neue', Helvetica, Arial, sans-serif;"> <a aria-label=3D"Lorem i=
+psum" href=3D"https://links.email.claude.com/s/c/J9hrnpZ8MWhrYlESh71g7Sye9D=
+EJP3zHYZuBHM1X3mUdZnkzcaFcoLr4PAnhkn44Cbmb-WKL-oxs5-Rdg7bmWbR2VBT1qbycx9Qu-=
+ErnXM6CMmhRnXhbuLVwFig39WKOJDzUGFAQNGgclv6vfioeKtTckXkJ9sk77AYMHbmyZSVUREDu=
+KrDbvjTEXQLnNol9g7iZyPaaD6l5pXgs8285C1fUuHrLONA83Befv4lhyw4GyIrCACQBYEPQzwN=
+-e5o0mduOLuljP4nV6D4ZlUj7dwncIMQV8gIQvHfILqf58cX_vyQuFpiwoW5BDMqwWsW8yfskZj=
+eqUNZtPdBcK0XsdE-TvCrtehifwFKzj2fO2BpYyBNZyxH6dqesHKuHw75CyEryoPRr0u37Tl1aP=
+2rsIbKwpAg4kXdNr_jNZRNuFG_yFuSVM0IwSeJtvSB7UUpNP9_TaKQilAe52JPipB8QoSituLGi=
+bMQO84aOo2HrN8ir-EbeyIzOPJ-VO_NkFT-KtDbGPdCtoqANl7er9fYzq0D0JySMJ71trHYAyO0=
+2qgQRAwYo6T3Qv7jlJgKmW9LR6WokMYHhV85fkuud13WIAVsPJh1qlExCSkIFxbsIZaaG6UFPQC=
+ztr1ivU504dSRbOai3Tzo/_xExu4VWcmOv_FbdCrtElMuk6jLA79vi/26" target=3D"_blank=
+" class=3D"primaryColor" style=3D"margin: 0; color: #ffffff; display: inlin=
+e-block; padding: 16px 8px; width: 145px; text-decoration: none; font-size:=
+ 16px; line-height: 20px; font-family: 'Helvetica Neue', Helvetica, Arial, =
+sans-serif;">Register for free</a> </td> </tr> </table> </td> </tr> </table=
+> </td> </tr> <!-- cta --> <!-- h2 --> <tr style=3D"margin: 0; padding: 0;"=
+> <td align=3D"left" valign=3D"top" style=3D"margin: 0; padding: 0; text-al=
+ign: left; padding-top: 36px;"> <h2 style=3D"padding: 0; margin: 0; font-si=
+ze: 28px; font-family: Georgia, 'Times New Roman', serif; color: #262624; l=
+ine-height: 34px; font-weight: 400;"> What Claude 101&nbsp;covers: </h2> </=
+td> </tr> <!-- h2 --> <!-- callout --> <tr style=3D"margin: 0; padding: 0;"=
+> <td align=3D"center" valign=3D"top" style=3D"margin: 0; padding: 0; paddi=
+ng-top: 24px;"> <table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpa=
+dding=3D"0" style=3D"margin: 0; padding: 0; mso-table-lspace: 0; mso-table-=
+rspace: 0; width: 100%;" role=3D"presentation"> <tr style=3D"margin: 0; pad=
+ding: 0;"> <td align=3D"center" valign=3D"top" class=3D"container" style=3D=
+"margin: 0; background-color: #f5f4ed; border-radius: 20px; padding: 24px 3=
+6px;" bgcolor=3D"#f5f4ed"> <table width=3D"100%" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0" style=3D"margin: 0; padding: 0; mso-table-lspace: =
+0; mso-table-rspace: 0; width: 100%;" role=3D"presentation"> <tr style=3D"m=
+argin: 0; padding: 0;"> <td align=3D"center" valign=3D"top" width=3D"48" cl=
+ass=3D"expand p0 left" style=3D"margin: 0; padding: 0; width: 48px; padding=
+-right: 24px;"> <img src=3D"https://assets.claude.ai/lifecycle/2002cee5f9d1=
+7390.png" alt class=3D"full-width" width=3D"48" style=3D"padding: 0; displa=
+y: block; border: 0; width: 48px; max-width: 48px; margin: 0;"> </td> <td a=
+lign=3D"center" valign=3D"top" class=3D"expand pt-16" style=3D"margin: 0; p=
+adding: 0;"> <table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpaddi=
+ng=3D"0" style=3D"margin: 0; padding: 0; mso-table-lspace: 0; mso-table-rsp=
+ace: 0; width: 100%;" role=3D"presentation"> <tr style=3D"margin: 0; paddin=
+g: 0;"> <td align=3D"left" valign=3D"top" class=3D"left" style=3D"margin: 0=
+; padding: 0; text-align: left;"> <h4 class=3D"primaryColor" style=3D"paddi=
+ng: 0; margin: 0; font-size: 18px; font-family: Georgia, 'Times New Roman',=
+ serif; color: #262624; line-height: 26px; font-weight: 700;"> Writing prom=
+pts that&nbsp;work </h4> </td> </tr> <tr style=3D"margin: 0; padding: 0;"> =
+<td align=3D"left" class=3D"left" style=3D"margin: 0; padding: 0; text-alig=
+n: left; padding-top: 8px;" valign=3D"top"> <p class=3D"primaryColor" style=
+=3D"padding: 0; font-size: 16px; line-height: 22px; font-family: Georgia, '=
+Times New Roman', serif; margin: 0; color: #262624; font-weight: 400;"> Get=
+ better answers with better questions, prompts, and&nbsp;more. </p> </td> <=
+/tr> </table> </td> </tr> </table> </td> </tr> </table> </td> </tr> <!-- ca=
+llout --> <!-- callout --> <tr style=3D"margin: 0; padding: 0;"> <td align=
+=3D"center" valign=3D"top" style=3D"margin: 0; padding: 0; padding-top: 24p=
+x;"> <table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0"=
+ style=3D"margin: 0; padding: 0; mso-table-lspace: 0; mso-table-rspace: 0; =
+width: 100%;" role=3D"presentation"> <tr style=3D"margin: 0; padding: 0;"> =
+<td align=3D"center" valign=3D"top" class=3D"container" style=3D"margin: 0;=
+ background-color: #f5f4ed; border-radius: 20px; padding: 24px 36px;" bgcol=
+or=3D"#f5f4ed"> <table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpa=
+dding=3D"0" style=3D"margin: 0; padding: 0; mso-table-lspace: 0; mso-table-=
+rspace: 0; width: 100%;" role=3D"presentation"> <tr style=3D"margin: 0; pad=
+ding: 0;"> <td align=3D"center" valign=3D"top" width=3D"48" class=3D"expand=
+ p0 left" style=3D"margin: 0; padding: 0; width: 48px; padding-right: 24px;=
+"> <img src=3D"https://assets.claude.ai/lifecycle/ec97c967f8c4a769.png" alt=
+ class=3D"full-width" width=3D"48" style=3D"padding: 0; display: block; bor=
+der: 0; width: 48px; max-width: 48px; margin: 0;"> </td> <td align=3D"cente=
+r" valign=3D"top" class=3D"expand pt-16" style=3D"margin: 0; padding: 0;"> =
+<table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" styl=
+e=3D"margin: 0; padding: 0; mso-table-lspace: 0; mso-table-rspace: 0; width=
+: 100%;" role=3D"presentation"> <tr style=3D"margin: 0; padding: 0;"> <td a=
+lign=3D"left" valign=3D"top" class=3D"left" style=3D"margin: 0; padding: 0;=
+ text-align: left;"> <h4 class=3D"primaryColor" style=3D"padding: 0; margin=
+: 0; font-size: 18px; font-family: Georgia, 'Times New Roman', serif; color=
+: #262624; line-height: 26px; font-weight: 700;"> Organizing your&nbsp;work=
+ </h4> </td> </tr> <tr style=3D"margin: 0; padding: 0;"> <td align=3D"left"=
+ class=3D"left" style=3D"margin: 0; padding: 0; text-align: left; padding-t=
+op: 8px;" valign=3D"top"> <p class=3D"primaryColor" style=3D"padding: 0; fo=
+nt-size: 16px; line-height: 22px; font-family: Georgia, 'Times New Roman', =
+serif; margin: 0; color: #262624; font-weight: 400;"> Create dedicated spac=
+es for your ongoing projects and show Claude your work&nbsp;processes. </p>=
+ </td> </tr> </table> </td> </tr> </table> </td> </tr> </table> </td> </tr>=
+ <!-- callout --> <!-- callout --> <tr style=3D"margin: 0; padding: 0;"> <t=
+d align=3D"center" valign=3D"top" style=3D"margin: 0; padding: 0; padding-t=
+op: 24px;"> <table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpaddin=
+g=3D"0" style=3D"margin: 0; padding: 0; mso-table-lspace: 0; mso-table-rspa=
+ce: 0; width: 100%;" role=3D"presentation"> <tr style=3D"margin: 0; padding=
+: 0;"> <td align=3D"center" valign=3D"top" class=3D"container" style=3D"mar=
+gin: 0; background-color: #f5f4ed; border-radius: 20px; padding: 24px 36px;=
+" bgcolor=3D"#f5f4ed"> <table width=3D"100%" border=3D"0" cellspacing=3D"0"=
+ cellpadding=3D"0" style=3D"margin: 0; padding: 0; mso-table-lspace: 0; mso=
+-table-rspace: 0; width: 100%;" role=3D"presentation"> <tr style=3D"margin:=
+ 0; padding: 0;"> <td align=3D"center" valign=3D"top" width=3D"48" class=3D=
+"expand p0 left" style=3D"margin: 0; padding: 0; width: 48px; padding-right=
+: 24px;"> <img src=3D"https://assets.claude.ai/lifecycle/3234115f356ea922.p=
+ng" alt class=3D"full-width" width=3D"48" style=3D"padding: 0; display: blo=
+ck; border: 0; width: 48px; max-width: 48px; margin: 0;"> </td> <td align=
+=3D"center" valign=3D"top" class=3D"expand pt-16" style=3D"margin: 0; paddi=
+ng: 0;"> <table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=
+=3D"0" style=3D"margin: 0; padding: 0; mso-table-lspace: 0; mso-table-rspac=
+e: 0; width: 100%;" role=3D"presentation"> <tr style=3D"margin: 0; padding:=
+ 0;"> <td align=3D"left" valign=3D"top" class=3D"left" style=3D"margin: 0; =
+padding: 0; text-align: left;"> <h4 class=3D"primaryColor" style=3D"padding=
+: 0; margin: 0; font-size: 18px; font-family: Georgia, 'Times New Roman', s=
+erif; color: #262624; line-height: 26px; font-weight: 700;"> Expanding Clau=
+de&rsquo;s&nbsp;abilities </h4> </td> </tr> <tr style=3D"margin: 0; padding=
+: 0;"> <td align=3D"left" class=3D"left" style=3D"margin: 0; padding: 0; te=
+xt-align: left; padding-top: 8px;" valign=3D"top"> <p class=3D"primaryColor=
+" style=3D"padding: 0; font-size: 16px; line-height: 22px; font-family: Geo=
+rgia, 'Times New Roman', serif; margin: 0; color: #262624; font-weight: 400=
+;"> Connect your everyday tools to make Claude even more useful and learn h=
+ow to do deep&nbsp;research. </p> </td> </tr> </table> </td> </tr> </table>=
+ </td> </tr> </table> </td> </tr> <!-- callout --> <!-- callout --> <tr sty=
+le=3D"margin: 0; padding: 0;"> <td align=3D"center" valign=3D"top" style=3D=
+"margin: 0; padding: 0; padding-top: 24px;"> <table width=3D"100%" border=
+=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=3D"margin: 0; padding: 0; =
+mso-table-lspace: 0; mso-table-rspace: 0; width: 100%;" role=3D"presentatio=
+n"> <tr style=3D"margin: 0; padding: 0;"> <td align=3D"center" valign=3D"to=
+p" class=3D"container" style=3D"margin: 0; background-color: #f5f4ed; borde=
+r-radius: 20px; padding: 24px 36px;" bgcolor=3D"#f5f4ed"> <table width=3D"1=
+00%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=3D"margin: 0; p=
+adding: 0; mso-table-lspace: 0; mso-table-rspace: 0; width: 100%;" role=3D"=
+presentation"> <tr style=3D"margin: 0; padding: 0;"> <td align=3D"center" v=
+align=3D"top" width=3D"48" class=3D"expand p0 left" style=3D"margin: 0; pad=
+ding: 0; width: 48px; padding-right: 24px;"> <img src=3D"https://assets.cla=
+ude.ai/lifecycle/60500ee9c3ae64f2.png" alt class=3D"full-width" width=3D"48=
+" style=3D"padding: 0; display: block; border: 0; width: 48px; max-width: 4=
+8px; margin: 0;"> </td> <td align=3D"center" valign=3D"top" class=3D"expand=
+ pt-16" style=3D"margin: 0; padding: 0;"> <table width=3D"100%" border=3D"0=
+" cellspacing=3D"0" cellpadding=3D"0" style=3D"margin: 0; padding: 0; mso-t=
+able-lspace: 0; mso-table-rspace: 0; width: 100%;" role=3D"presentation"> <=
+tr style=3D"margin: 0; padding: 0;"> <td align=3D"left" valign=3D"top" clas=
+s=3D"left" style=3D"margin: 0; padding: 0; text-align: left;"> <h4 class=3D=
+"primaryColor" style=3D"padding: 0; margin: 0; font-size: 18px; font-family=
+: Georgia, 'Times New Roman', serif; color: #262624; line-height: 26px; fon=
+t-weight: 700;"> Applying it to your real&nbsp;work </h4> </td> </tr> <tr s=
+tyle=3D"margin: 0; padding: 0;"> <td align=3D"left" class=3D"left" style=3D=
+"margin: 0; padding: 0; text-align: left; padding-top: 8px;" valign=3D"top"=
+> <p class=3D"primaryColor" style=3D"padding: 0; font-size: 16px; line-heig=
+ht: 22px; font-family: Georgia, 'Times New Roman', serif; margin: 0; color:=
+ #262624; font-weight: 400;"> Explore how people in jobs like yours use Cla=
+ude&nbsp;daily. </p> </td> </tr> </table> </td> </tr> </table> </td> </tr> =
+</table> </td> </tr> <!-- callout --> <!-- p --> <tr style=3D"margin: 0; pa=
+dding: 0;"> <td align=3D"left" style=3D"margin: 0; padding: 0; text-align: =
+left; padding-top: 12px;" valign=3D"top"> <p style=3D"padding: 0; font-size=
+: 18px; line-height: 24px; font-family: Georgia, 'Times New Roman', serif; =
+margin: 0; color: #262624; font-weight: 400;"> Bonus: You get a certificate=
+ of completion once you&rsquo;ve finished the&nbsp;course. </p> </td> </tr>=
+ <!-- p --> <!-- cta --> <tr style=3D"margin: 0; padding: 0;"> <td align=3D=
+"left" valign=3D"top" style=3D"margin: 0; padding: 0; padding-top: 24px; te=
+xt-align: left;"> <table role=3D"presentation" cellpadding=3D"0" cellspacin=
+g=3D"0" border=3D"0" class=3D"mainCta" width=3D"145" height=3D"50" style=3D=
+"margin: 0; padding: 0; mso-table-lspace: 0; mso-table-rspace: 0; width: 14=
+5px; height: 50px; border-radius: 10px; background: #141413;"> <tr style=3D=
+"margin: 0; padding: 0;"> <td align=3D"center" valign=3D"middle" style=3D"m=
+argin: 0; padding: 0;"> <table role=3D"presentation" cellpadding=3D"0" cell=
+spacing=3D"0" border=3D"0" style=3D"margin: 0; padding: 0; mso-table-lspace=
+: 0; mso-table-rspace: 0; border: 0px;"> <tr style=3D"margin: 0; padding: 0=
+;"> <td align=3D"center" valign=3D"middle" height=3D"44" style=3D"margin: 0=
+; padding: 0; color: #ffffff; font-family: 'Helvetica Neue', Helvetica, Ari=
+al, sans-serif;"> <a aria-label=3D"Lorem ipsum" href=3D"https://links.email=
+=2Eclaude.com/s/c/0O5WapyssL6ISHNywUzLl=
+WnkAKmGup_yp5-OVBo3Sby28bPsEW9SxHtpJqP=
+BWqfbBLMtx_kA1_KRPrJHCTuGCooLf48SDgRv3h3-7hbcEGJAzRvw7W5Ej_CNDcuRppLg6Ub3qT=
+TO57LeqKIAqHu52QkZPnLyrnsNqC57Nd0Zz-I4fcDK67bCJ6AttXctdxa4we3-Cy3WUi-sREREh=
+X_6iFB9bRGv3gL-syR75_HN9BjSnSxEkGxeOWnfcOWV_G1pCfybyvucd0X0Xhmbj1rWPcmk9Unh=
+E8wjeWIDemfbu8oj32_REpGHPZOV3ch8apmv_7yRrrXnWX3NdJ50xf-1bQuf8B7zEmERhRxD_0l=
+Bj_Xy7b-sqICfrjHny-RltdhQ8po0eRfNOq9s4GC4IKceEUMWo-elRDctAqMRASUw8w7bkO0sMn=
+F3gTOsIZiAGa1JHZujR9DqKmBKNZvit4G2oIEmZxL_MBCv-O3WClv7Wokr1rc59AvRDc5ZKRpDS=
+V6uE-Tz9af4swyAM-hkVBZmoFViINeWNbGsNongWviTowHBzAg-M3LvaQ6f45TufN4t2iNFgJIi=
+M1RPf0_4VqbtyO_LFLeOG7IAUteAvtaesgqnVhuG9D9aQIONniS0v8DpW5BuGsRzRX0lveN9FwA=
+4/VpBrGSpNSbUFtk9WdGMSPDdqfDsIwfHQ/26" target=3D"_blank" class=3D"primaryCo=
+lor" style=3D"margin: 0; color: #ffffff; display: inline-block; padding: 16=
+px 8px; width: 145px; text-decoration: none; font-size: 16px; line-height: =
+20px; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;">Start C=
+laude 101</a> </td> </tr> </table> </td> </tr> </table> </td> </tr> <!-- ct=
+a --> </table> </td> </tr> </table> <!-- content --> <!-- footer --> <table=
+ role=3D"none" cellpadding=3D"0" cellspacing=3D"0" border=3D"0" width=3D"64=
+0" style=3D"width: 640px; background-color: #141414;" bgcolor=3D"#141414" c=
+lass=3D"full-width footer"> <tr> <td align=3D"center" valign=3D"top" class=
+=3D"container" style=3D"padding: 32px 36px;"> <table width=3D"100%" border=
+=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=3D"width:100%;" role=3D"pr=
+esentation"> <tr> <td colspan=3D"2" align=3D"center" valign=3D"top" style=
+=3D"padding-bottom: 48px;"> <table width=3D"100%" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0" style=3D"width:100%;" role=3D"presentation"> <tr> =
+<td align=3D"center" valign=3D"top" style=3D"padding: 24px 48px;border: 1px=
+ solid #D97757; border-radius: 10px;"> <table width=3D"100%" border=3D"0" c=
+ellspacing=3D"0" cellpadding=3D"0" style=3D"width:100%;" role=3D"presentati=
+on"> <tr> <td align=3D"center" valign=3D"top" style=3D"text-align: center;"=
+> <h2 style=3D"margin: 0; font-size: 28px; font-family: Georgia, 'Times New=
+ Roman', serif; color: #ffffff; line-height: 34px; font-weight: 400;"> Was =
+this email&nbsp;useful? </h2> </td> </tr> <tr> <td align=3D"center" valign=
+=3D"top" style=3D"padding-top: 16px;"> <table border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" role=3D"presentation"> <tr> <td align=3D"center" valign=
+=3D"top" class=3D"center" style=3D"text-align: center; padding-right: 12px;=
+"> <a href=3D"https://links.email.claude.com/s/c/7DQ3Ax0WdrN-zYs2mHZ9FlgiyX=
+k0sQxn4xeFSM9d9UYoElMgGV6Pwhl_Og3k-DiGSlALAYgTSNwvj_xJ8u7p7_jA5yevRVy_3lTUI=
+Po-l2RG95-VDt09UuJhHWOdiVLHj_JYAg3Ne8lKWRTNXppbi2VyWqHWsgdJwVF1Hha84klwfDby=
+pA_ogApmD42kChAj4I3GC78vsHXHuRkKgKg2pyhBg6UW-he5J2HJ8Hc0vaEXlBUC1WC_eHPvHRO=
+NtQ-VlEk1JqPc-fA3-v57m4gD_sE49OPohQvkkSUUOzJ6wrrTalVOclisOENQz6J8k7CuS-6C-s=
+i2OgXM16TYK3qqZxAPuoE5zCym3W9J1fOcVBYoZfKqr3TCG4yvlFTZdwP5_QNhA9EpQFzFvfm6P=
+9Bum_cYOJfeWu1eFCtzjpAH9fwKNYthc0HXmwNgSqE04OAdR3T_9u4FKR6s8hgDN1H_m46RyLBZ=
+YSX4XdAJWal7vColA38vJmGztiIpmphOdkVxn_Igu9jlqj_o-lCiVld8aTelzl3U29clbsTPbiP=
+60OIWrTyLcYvw5ifiLCoAh2uSXoaO2c4RFq7sqIjMBr_sW-y5QulBlrn8dnsO28FQ8N-TYm0Cd9=
+gM8RktfJ7T5eThTH-sUUjP2SLBBVAaRjuCcg6Fh0yHGKiMVJbMeUJ0ww/SYsBKS65FFdlN8Sc7Q=
+9KIQcmpWs-qVA9/26" target=3D"_blank" style=3D"text-decoration: none;"> <img=
+ src=3D"https://assets.claude.ai/lifecycle/af7623b458fc1f20.png" alt=3D"Thu=
+mbs up visual graphic" width=3D"48" style=3D"border: 0; width: 48px; max-wi=
+dth: 48px;"> </a> </td> <td align=3D"center" valign=3D"top" class=3D"center=
+" style=3D"text-align: center; padding-left: 12px;"> <a href=3D"https://lin=
+ks.email.claude.com/s/c/NgHX0VSfHI-JDp2IN3BAr4GelxiTxPEa_QrMguMWGBc4IQ9AqPN=
+AQuSe_MxsYs4jafhAl3e9DHvDA0VmqiKBVg6kLBM-8-xdnXQ1nY9p8Dm-TKD7wyuoqBYN4TDYpB=
+n-9t_s00bS9MAaC9193pWE6m-taU4AG6IZ-vlSXOtcRJmXQGN9kbO2EdKRwNwsG3M1aNsJQsUaX=
+Sg79XXjUkCzhgprOsls_aMlV2KQrJu5VT3FtC-G6Taiejwltvso6ncMYKzM9EdRmoje8POgNzZn=
+DARez1simzB_yW02yquFLgBxuQZa9WMXNuXgTYkbn6-qcJmdGnLScn8BmykxvetSzQ_QNYy0lqZ=
+s6LGTEe1W1S8fUU9wgzmhNS2VXTYPPbm1FLD6KTZtl2eHbZk6D46VtGnVDhR13Loj3ETlpj1j5t=
+yp8ZPRgcwls8fwwlc6zgKFPgAebqxCNlIwTfAwpylVyG-TmNqeD1RxVrF6k1itV2_N5D80Dat5o=
+Yau9mewT9ivwaXdB_gtthSrSFnpAFwS0RuFV1HXffC8kxXUXKuftJ3v0-UAOOT-iF6jY1kGG_3A=
+mpDTl1fAURzkZepQI3dNa2lD_5Y2DdIbpPRpbMX2rBiY4CoEfD0S2Jky_vC6kAGEQhfFpiyJOxt=
+VqoJb3Dwl9PxT63lgE-56Igbitx2HwX8ONFom8-8p/6kcsYmxP9U5QguI0YE53cmLWQv1TE30o/=
+26" target=3D"_blank" style=3D"text-decoration: none;"> <img src=3D"https:/=
+/assets.claude.ai/lifecycle/3e3d436bc505f397.png" alt=3D"Thumbs down visual=
+ graphic" width=3D"48" style=3D"border: 0; width: 48px; max-width: 48px;"> =
+</a> </td> </tr> </table> </td> </tr> </table> </td> </tr> </table> </td> <=
+/tr> <tr> <td align=3D"center" valign=3D"top" class=3D"expand"> <table widt=
+h=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=3D"width:=
+100%;" role=3D"presentation"> <tr> <td align=3D"center" valign=3D"top" clas=
+s=3D"center" style=3D"text-align: left;"> <a href=3D"https://links.email.cl=
+aude.com/a/sc/LWxAhvbEEk0l9QLhg5Qmd7FeXv5ZjCly4DDoRMQdwtEsULoflE27cNuPhzbqj=
+VzGgHRyo2IHtnz4gMFtGPWdh7i-mqgjIMxwiRwJX1eljwUZP_oVEQSvx3k2HhnHIQUbfLbpmYTX=
+MzRWVBqIJ4e4d9ccjUa8zkn_T7W4a0WQ5TI5M4UdyFwMTWS54W5_TJxD8V_kLDu5QvgmXG9y8iW=
+1mySrlWSHshBWD4o4qESC-6WXiW959jvDnFpQVD7PQ2IvDQpLtxFwaCSWqIh24TN1NtJ9Mz48bP=
+dqc_wuMNVZDf3NbSd4AAOzhbRPetpXUtaKkOG74d8yJWh3Ygk2dUTUmwRY8v86My8HsOzVVGwQO=
+awYMtHtgZM0u4unPXCKKqLk9GQktm0CKM_JmC-0QAOnBD7oc1V5J7iQOiwUhp1VMVMOsC_YYqnv=
+BvUVeK3rMAR7Kh_eSVH6j87WHKbui35ovb2WeQ6DTm-1HNtPb9722QPNRGkQ8wgNVIu_V70XXjX=
+QreR2b0JKUv-cBP_hXuyLk2neK7jVfwN7ldYNltsu3UVj/9Vrrrfze8g3en00rWZrLjc9AGVuwp=
+LkC/26" target=3D"_blank" style=3D"text-decoration: none;"> <img src=3D"htt=
+ps://assets.claude.ai/lifecycle/2484b55894b6ee74.png" alt=3D"Claude" width=
+=3D"146" style=3D"border: 0; width: 146px; max-width: 146px;"> </a> </td> <=
+/tr> <tr> <td align=3D"center" valign=3D"top" style=3D"padding-top: 28px;">=
+ <table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" sty=
+le=3D"width:100%;" role=3D"presentation"> <tr> <td align=3D"center" valign=
+=3D"top" class=3D"center" style=3D"text-align: left;"> <a href=3D"https://l=
+inks.email.claude.com/s/c/QkKDytNw4kxojjHq1oteBsIiVERgtbQJlWTdebHK1A6oAOElF=
+7xvROJRkkRRoGmIpiyJJYJqlJ8pD6syT67mdQ1lvjeyPqdcIlx2S4v5JcrZHt1t6uLjJ5M_DTNN=
+COuF2BAJzpMAowGC0aYffH95s7FbZqncaT3V6S56tib23L-bN0EOFcQZSX5-qAXUEZ6Y8Gue-H7=
+nEyLR1SPYFsw3KzzBDNhrE_r-g-n6rrnHlOJzmJDN9ekzDMtbJUpMG5xJsgGaDezLTapfzSvX8L=
+FP0XW4GejeOWnougzng0zora8EyiwTlIn0SsGgY4l2iZjVDQipfAZa-0O3U6BlxM6kdZLqZLZWi=
+KdqmfkxZshW3layDePgdkAF5aKbL4VBMyzM-b1DtYs2B4nGfrMeGIVCjs_mnXNI7JDo1tcoj5IU=
+bfESoBTvUNYHNZQu9OACwRlgtoHNWYHPDVMTVt_RGjLCTjX6D0bGd9Q6m8PvpnyRXTMy1knlM2e=
+je29wCTXzUTf2micLhNYQE1Rg0KNf-OoaFDLcCtzkG4T1oUyZOM9app3aqXPMSDc5KobLCOuILb=
+UmJ9gvuc426enmA9d-mM3E56d1KUHntfngOZ3mVqRY_W3Pd7autalZhqNr5rVda6PXn70LPD2dD=
+Khr_uPYKxQcBpIHgKVtVtQ/t-E71QMidI9nkbVqYs_MlWLLwsJE0yQd/26" target=3D"_blan=
+k" style=3D"text-decoration: none;"> <img src=3D"https://assets.claude.ai/l=
+ifecycle/b907a8fc019739d7.png" alt=3D"Download on the iOS App Store visual =
+graphic" width=3D"108" style=3D"border: 0; width: 108px; max-width: 108px;"=
+> </a> </td> <td align=3D"center" valign=3D"top" class=3D"center" style=3D"=
+text-align: left;"> <a href=3D"https://links.email.claude.com/s/c/iRvWNq7JH=
+arm62i7OOnZSHvE1ONejyAfhw-asDg-jY_MaAK_RNRWTk1xxTG50lpdwaIDgY_SNrf20fF27lDl=
+d3OKcpbbckSQ0eQwc4cIcJtMJzkVOiVonIrPzZwxCBaPxloFyA-_yo6wNucCZ3qNHqmxZiUj-ib=
+AomgYrvEG2dhZVZUxjpaQ6A5XSQT8SJl7tP3jl2mBfPnw_1dLppyIX-pnb856rC1WxBcTaOBFgZ=
+ucnY2DFuPkCm45_sSIlcVyXHdyKQWcCUWlKplHaxV363Npr65QIcOngJ_riSO2ItQz_h76gjd6U=
+8nkk7wyuyAQ90XzzeYvPIPoq7TJ9PSNj-C4_kOp4KIGKTaAOCoR7_sF_OzYNf_RhaNJQiEdo2iT=
+dmRqAJvLrWWQbibfuT1DvPelrZVA8V0kQJ7oznOKKZ8NckDjzmezTlsYSi0QXndkQj1cUR8iedr=
+voHBrMolfVHuc5dZb1hsYmBfJjmAWCfVUE2TcbPwNNreNGI9svl4F6DI1oZLJ2TugImqg2X3BY0=
+fpF6lps4pNagmJfhpiIXqhmr3lxzoUNMXumuLSWkrD3dInAcmZExuMGoTiAW3K4zixYlRUj_4Pw=
+p6746hPtc1xawEhCT7u1tzcMxnHdMcI4Sw-mI0S7Plty-mI7pDHEti7AMgUqE42U0BH2gZcdSyC=
+QS-mAzW6/rLbsHeVfhfzA5D93pMxzabftx7u7oqQr/26" target=3D"_blank" style=3D"te=
+xt-decoration: none;"> <img src=3D"https://assets.claude.ai/lifecycle/9f0c2=
+175bdfc41a1.png" alt=3D"Get it on Google Play visual graphic" width=3D"108"=
+ style=3D"border: 0; width: 108px; max-width: 108px;"> </a> </td> </tr> </t=
+able> </td> </tr> </table> </td> <td align=3D"center" valign=3D"top" class=
+=3D"expand pt-24" style=3D"width: 280px;"> <table width=3D"100%" border=3D"=
+0" cellspacing=3D"0" cellpadding=3D"0" style=3D"width:100%;" role=3D"presen=
+tation"> <tr> <td align=3D"center" valign=3D"top"> <table width=3D"100%" bo=
+rder=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=3D"width:100%;" role=
+=3D"presentation"> <tr> <td align=3D"center" valign=3D"top" class=3D"center=
+" style=3D"text-align: left; width: 40px;"> <a href=3D"https://links.email.=
+claude.com/s/c/PPOEFPecibOCR190VJfSz96gu7QcHaIk29W8c0OvoYXJ_yxOCiOVdzXFbGB1=
+Pwhyb9zTUFUkeESkq9GyHggDWhOzyPr-OGNzvS_TqawCc4JCiSirqvO4NgM2wy8elioF5GD4XZ0=
+jLHe39JVcjd1XYeJtAbSUPZ5J6dpV-FyBB7VX09CnqCTv7_-10JUTiVX5URkn2WcvGhWMqGPFzj=
+D7pELAsJ6gOYCCmL80V6IOcS6Qm4cfMCojZowZ6r17uKEeYG0E6PlCNNTDcr8yAMabF-zlNNqL3=
+JH1VmsOnG2KvftzTjutZLiRTN7nw94bjdYXVrHPppHranDV2i3Wpct0g5ikd1UucsuZejrt5EKa=
+m_c8igk-wnHknaiwIvp2s2qHOEChuarv7rVu9aTNKv76HYZGlyBXkrDWBSnB94WCWuGe5KpsWWc=
+et9wN6aYE4Ng7nkV0EU_NoHT3iTXeVFxrxfVBZlPlbpIBQD4dzb-3zF7FKV4hGcodVDKuJJJDSZ=
+qEKIvJ879X4S37fEDjHSSDJlzmTuZFWgiyTlYXM7_rozx8JoP5OMsccJ9Fmjp7d-ayOg4dO6jXg=
+zcdpuKItAhT25qTP-MKuOeHHlwcyckef3ZqgtGQWTDvLpE/SPJqaLUrh3jyV2Ck0_nEzzfpVmpo=
+NNeU/26" target=3D"_blank" style=3D"text-decoration: none;"> <img src=3D"ht=
+tps://assets.claude.ai/lifecycle/e8e41da3af121bf5.png" alt=3D"Instagram" cl=
+ass=3D"marAuto" width=3D"36" style=3D"display: block; border: 0; width: 36p=
+x; max-width: 36px;"/> </a> </td> <td align=3D"center" valign=3D"top" class=
+=3D"center" style=3D"text-align: left; width: 40px;"> <a href=3D"https://li=
+nks.email.claude.com/s/c/0pzPdM3GC3zS5QU0niU7jO9BfwsLxKM-BVxBRpZatsVKL-SNfL=
+t476pBHt2LDCzO5b7UGRViRRlQ3yJ7nheZKkNnNirAivWRQZa_9fT7S9yAr8a_7P9mHmjjCKB8C=
+C2GQVbWZzhScd_OHl2stsVtFupmXBxk71VvELrm2Cs1rhxEhXlc7SiWb_2zq5h0xwirlz-CxiHl=
+yHJBtawoNgQgmh9vlx18KULK4aCrc6I8uGMI_uZGDmS6e9Ti-VCRyjVW5o0P2pSTclEMjCAz2fl=
+HayjAyt819QZXR6TWTnSt9fw-pXh8h160IxlsF97AR4Y8DjTqbTJc1B5kA_saixwGrVw7TUvwQH=
+wobx_ZmO8YrkKf2TPmG4DzWwCYAmsOb1BlyPzAcfF2-J8eKIQ-6HG9oyCorFyZV0GIHvbNdn6zo=
+F3XuIplcWIpcvSKwkkxHJVDGZGJi4vmnjRzuJG47qNVNtaPvBoHVQ3Kv2GLtw-E10PCG5tzUGSA=
+t5bEXHxcyjC9OjgMHaEyHqsaMTPxZRRRsToCamAxxlfs-2cIyBDIyTXyz7jrs-04E92L3iSzxWw=
+Wdo3r2fsLCr4v6brm_Hzobf9GFN2FItO4mtpXPkCBQiSdG9L5oE4o/m9NQvmx2oNds46QeTSI49=
+EYnS4A74aEh/26" target=3D"_blank" style=3D"text-decoration: none;"> <img sr=
+c=3D"https://assets.claude.ai/lifecycle/6265a366a6d91b43.png" alt=3D"Linked=
+In" class=3D"marAuto" width=3D"36" style=3D"display: block; border: 0; widt=
+h: 36px; max-width: 36px;"/> </a> </td> <td align=3D"center" valign=3D"top"=
+ class=3D"center" style=3D"text-align: left; width: 40px;"> <a href=3D"http=
+s://links.email.claude.com/s/c/45OoX6TDGTTjfWaIdjAMAykJAr2UE5P1Z1nGSQ9DoxI_=
+Wli9ATdUvdKKOP4nam37uwbylCEDzsjVSZ-vL7FeXVybYwEOhQPMC5T0ZwLfz8WcVGwwEJr7l0G=
+p5Cgr_BqWO4nnxrEfd8rfvknVyBEG20-wuFXTOhiIagX44GB-GoKEz-OSpfKSnUTPN4B1FK9ikU=
+-DR9gFT1Gr9Q9JJnPLgSHg51bn8K3c3FKr7WYAl3BrbX5FWwkEd8tDwGwsqQB0_7ZM4dSGsDr9h=
+dXguMjxEwk5FGT-c6SXzB9tNbTMo_Pmk-QRr3aMfpykle3PHC6ZZgnRth3YWJEF8OBqQtcUaPwP=
+fu22I_sjtI8puUzkCCVg7NQBWE5rVuROF9lFYaDg0cdAC9LnLoZ0FRzVJtIIzRfEol0q21kY3Zo=
+IpyJx7Rj-ageWOQDgtPDKtb1gsQHWg70il5TbzgtqEZ9HapIXQScZwm8GTxupIBtu07Clh35aWN=
+xbJKJL6Tmgx6_NYJEBAcmM-VkWiCYCWOqPdyEuzEAAfiIfY4MGPWUKFhqzJ-U7MrU/bLz23xEUX=
+_howrZwdYIGrfJCMTv0Jv3Y/26" target=3D"_blank" style=3D"text-decoration: non=
+e;"> <img src=3D"https://assets.claude.ai/lifecycle/7ed00bcfd560fe8a.png" a=
+lt=3D"X" class=3D"marAuto" width=3D"36" style=3D"display: block; border: 0;=
+ width: 36px; max-width: 36px;"/> </a> </td> <td align=3D"center" valign=3D=
+"top" class=3D"center" style=3D"text-align: left; width: 40px;"> <a href=3D=
+"https://links.email.claude.com/s/c/cqsUAHLkUdTWFnU1ggVPLmGvvKipzE1N96MFUD7=
+iED-j3INLzHk4furxjw5VMA8lXhacWKdDOVwx7wD33S-bq0k4mdrs0fKSxANumtLhz-Wk0MRQcG=
+kRohHycSp70JCEAQgMfbpRufbVUKDMnVX00z06GzSgBBG3U_06DhnSIq4_1JQ-lO7OI3hvSB_O1=
+S-fsfT9U4all28dt9RTI7jzbBawJbZQq6ZwCmfH_Ju38iZF6zIsYj91AagM6FJAM8TzC50lMlXe=
+HRj3KAdo0nvEI7dz4lei7p3-KBOq54Z_Fa1SN5czkcPT68O-bp4KwTQ8V3KDDlkmYzm9E9c8Ik4=
+7ulh1cpbI2C_o-SlOuZV22Ns7OxVri1RUZL2XUAa5oOBrT1slYVzURltHHOxk5NcYRzOM5-S6xC=
+p1RPLo76fWBgcdWMwI7jwOuWhIsPI8c5Dkgs1zlKGGB7brVfV5JviLU00RTozIxYPwKyLaFgkb8=
+ZQbZ14OgrXCJExLp83X7T5clQ6QAHgIC7MYSLUOHZkEKSx1avsQPFn2xRbmpjnL2ZQBofP9Da5v=
+nDXRrhFxMtz2ecn8GoNc2tr6tinwm6q6fB4PjUd-o5zFjxV0YpA/_mv8X5VqUesvAZ8KCX3ie7O=
+IKSEInItt/26" target=3D"_blank" style=3D"text-decoration: none;"> <img src=
+=3D"https://assets.claude.ai/lifecycle/02cf8e7253afdb7a.png" alt=3D"Youtube=
+" class=3D"marAuto" width=3D"36" style=3D"display: block; border: 0; width:=
+ 36px; max-width: 36px;"/> </a> </td> </tr> </table> </td> </tr> <tr> <td a=
+lign=3D"center" valign=3D"top" style=3D"padding-top: 24px;"> <table width=
+=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" style=3D"width:1=
+00%;" role=3D"presentation"> <tr> <td align=3D"center" valign=3D"top" style=
+=3D"background-color: #87867F; height: 1px; font-size: 1px; line-height: 1p=
+x;" bgcolor=3D"#87867F"> &nbsp; </td> </tr> </table> </td> </tr> <tr> <td a=
+lign=3D"center" style=3D"text-align: left; padding-top: 16px;" class=3D"cen=
+ter" valign=3D"top"> <p class=3D"footerCopy" style=3D"font-size: 12px; line=
+-height: 16px; font-family: Georgia, 'Times New Roman', serif; margin: 0; c=
+olor: #B0AEA5"> Anthropic PBC, 54&zwnj;&#8203;8 M&zwnj;&#8203;a&zwnj;&#8203=
+;r&zwnj;&#8203;k&zwnj;&#8203;e&zwnj;&#8203;t S&zwnj;&#8203;t, PMB 9&zwnj;&#=
+8203;0&zwnj;&#8203;3&zwnj;&#8203;7&zwnj;&#8203;5, <span style=3D"white-spac=
+e: nowrap;">Sa&zwnj;&#8203;n F&zwnj;&#8203;r&zwnj;&#8203;a&zwnj;&#8203;n&zw=
+nj;&#8203;c&zwnj;&#8203;i&zwnj;&#8203;s&zwnj;&#8203;c&zwnj;&#8203;o, C&zwnj=
+;&#8203;A</span> <span style=3D"white-space: nowrap;">9&zwnj;&#8203;4&zwnj;=
+&#8203;1&zwnj;&#8203;0&zwnj;&#8203;4</span> </p> </td> </tr> <tr> <td align=
+=3D"center" style=3D"text-align: left; padding-top: 16px;" class=3D"center"=
+ valign=3D"top"> <p class=3D"footerCopy" style=3D"font-size: 12px; line-hei=
+ght: 16px; font-family: Georgia, 'Times New Roman', serif; margin: 0; color=
+: #B0AEA5"> This email was sent to <span style=3D"color: #B0AEA5; text-deco=
+ration: underline;">sarainspire05@gmail.com</span>. To opt out of future em=
+ails, click&nbsp;<a href=3D"https://links.email.claude.com/s/u/hSyIwh8LAy48=
+B0kUzf7ECCoLJGQxWJXlNL0muCmIDUD-YeIG-E3MG3Y2UN9uhauYhEi4bfZ-cUDtYAwlnqE59rG=
+_tDb_IsLzdEUXj_n3Xe6G66d3hFG7xrM5wXIb9-sqEf9Po0SrQ-aj8EDJyAOpvCBvZvSBQeAXw2=
+s2pkuYz5rfCQDypziXz91aMJlo1N5sXGyuiRgu_88z5XV4/IO871-OPNjGRWWVqdhl87aVUVOGe=
+JUDY/26#footerUnsub" target=3D"_blank" class=3D"footerCopy" style=3D"color:=
+ #B0AEA5; text-decoration: underline;">unsubscribe</a>. </p> </td> </tr> </=
+table> </td> </tr> </table> </td> </tr> </table> <!-- footer --> </td> </tr=
+> </table> </div> </td> </tr> </table> </body> </html>
+--d62b276bf330d1b3f74745fe0c3a86bcd5cff5cb03655f23755f99ea7786--

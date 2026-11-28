@@ -1,0 +1,33 @@
+======================================================================
+AUTOMATED PHISHING THREAT REPORT
+======================================================================
+Generated: 2026-11-24T13:56:55.706921 UTC
+Source file: gmail_1a18d2636f9d5c1c.eml
+
+--- EMAIL METADATA ---
+From: Claude Team <no-reply@email.claude.com>
+To: sarainspire05@gmail.com
+Subject: Set your preferences once. Claude saves them for next time.
+SPF: pass | DKIM: pass | DMARC: pass
+URLs found: 28
+Attachments: 0
+
+--- VERDICT ---
+Classification: Legitimate
+Attack type: Unknown
+Risk level: Low
+Final threat score: 0.0/100
+  Rule-based score: 0.0/100
+  Local LLM score:  0.0/100
+  LLM confidence:   0.0%
+Campaign: Not correlated to any known campaign
+
+--- RULE ENGINE FINDINGS ---
+  No rule violations detected.
+
+--- LOCAL LLM ANALYSIS (Ollama) ---
+Local LLM timed out - using rule-based analysis only.
+
+======================================================================
+End of report
+======================================================================

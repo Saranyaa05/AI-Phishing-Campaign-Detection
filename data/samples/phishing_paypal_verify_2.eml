@@ -1,0 +1,26 @@
+From: PayPal Security <security@paypa1-verify.xyz>
+To: rahul.mehta@example.com
+Subject: Urgent Action Required: Your Account Has Been Locked
+Date: Mon, 03 Aug 2026 11:40:05 +0000
+Reply-To: support@paypa1-support.tk
+Return-Path: <bounce@paypa1-verify.xyz>
+Message-ID: <fake124@paypa1-verify.xyz>
+Content-Type: text/plain; charset="utf-8"
+
+Dear Customer,
+
+We have detected unusual activity on your PayPal account. Your account has been temporarily locked for your protection.
+
+To restore full access, you must verify your identity immediately by clicking the secure link below:
+
+http://paypa1-secure-login.xyz/verify/account?id=9931
+
+Failure to verify your account within 24 hours will result in permanent suspension and loss of funds.
+
+If you did not request this, please confirm your identity anyway to avoid unauthorized access:
+http://bit.ly/3xVerifyNow
+
+This is an automated security alert. Please act now.
+
+Regards,
+PayPal Account Security Team

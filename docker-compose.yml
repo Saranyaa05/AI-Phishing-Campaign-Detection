@@ -1,0 +1,30 @@
+# docker compose up -d --build              -> dashboard on http://localhost:8501
+# docker compose --profile ai up -d --build -> also starts a local Ollama (run the model pull below once)
+#   docker compose exec ollama ollama pull qwen2.5:3b
+services:
+  mailguard:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      OLLAMA_HOST: ${OLLAMA_HOST:-http://ollama:11434}
+      PUBLIC_APP_URL: ${PUBLIC_APP_URL:-http://localhost:8501}
+    volumes:
+      - mailguard_data:/app/data
+      - mailguard_credentials:/app/credentials
+    restart: unless-stopped
+
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["ai"]
+    volumes:
+      - ollama_models:/root/.ollama
+    restart: unless-stopped
+
+volumes:
+  mailguard_data:
+  mailguard_credentials:
+  ollama_models:

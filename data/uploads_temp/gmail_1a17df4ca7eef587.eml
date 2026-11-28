@@ -1,0 +1,2159 @@
+Delivered-To: sarainspire05@gmail.com
+Received: by 2002:a17:906:9b54:b0:c49:97ee:a41c with SMTP id ep20csp643449ejc;
+        Tue, 27 Oct 2026 08:22:37 -0700 (PDT)
+X-Received: by 2002:a05:6214:262b:b0:915:ea96:d746 with SMTP id 6a1803df08f44-91c48e32d6emr185065546d6.28.1793114557428;
+        Tue, 27 Oct 2026 08:22:37 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1793114557; cv=none;
+        d=google.com; s=arc-20260327;
+        b=EphH0Xjq56alYbd6wtOfqtN9N1/Rdp0hSmbo8pjQkBCigFYWawWN1qoDOFrzxDrh1r
+         6eL1vxcuYrwT9FEDNFTpDJSelGQeCZ7WFNn1KTLMqQ/DofXZtmUO5NUDe1nfZwSSNs8Q
+         nS09O7cniPP/IDMySGGV5VczCsLYBu19gZnPzFnEqiAANkJznz24BGUHBT4pqH6faHlH
+         zOIQIfsXz2UhyDbm147iQ/TO7CBQ/Mw7Zr8hTHwVgRgNEcroOu+KjbQOFHSr4elPLgAK
+         JJLhc9TxRvPd2T25HY/leg+RpjXIqcFxvVcjraiJgIpK5zXcuNklKwBZO1NSBXaeiJYb
+         MhZA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=message-id:list-unsubscribe:list-unsubscribe-post:to:from:subject
+         :mime-version:date:dkim-signature:dkim-signature;
+        bh=rltJNVpm8ezZhpWQOA2ASaHttOLRaJGTqg6Np3YYSjw=;
+        fh=Sfrzk9d948upzzGIMoG/YNTdzFLwXk6BFbyX5hNHjAE=;
+        b=UPtAkvwY/LExelwcSVrg6lmQBvwZvH28DDrKdkGKXaqgLd32lDNLpr6FhKwDNIprTX
+         jAjSUrsSHJTAoTdj7+A1eRke0jug+yhQwgFdpz+sCtK4KHqrE172ri5+aOsc5ZtD8Iye
+         m3omOkIZx/LDJvE0fDt0sIZC+5X1ahHfyQdokI6mLaDr8bz+TSxim2CUICgg3rgRz/bb
+         K/M2io3HsaCI0R7S1rrT3D/wwMGazMkbIo8eyjZi2hd7kONshDWmGAQFKCYI77GCS0sG
+         y0h8JNSiUOowjmbqvWP0wQDBIDW5vPs7+viaWmijgn1cGCEbJtuI9INdDcz6Pv8ezlhB
+         oSJw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@cio56699.news.n8n.io header.s=pic header.b=xCM3FMBY;
+       dkim=pass header.i=@mailgun.org header.s=mg header.b=eyRgoVtP;
+       spf=pass (google.com: domain of postmaster@cio56699.news.n8n.io designates 161.38.193.23 as permitted sender) smtp.mailfrom=postmaster@cio56699.news.n8n.io;
+       dmarc=pass (p=REJECT sp=QUARANTINE dis=NONE) header.from=n8n.io
+Return-Path: <postmaster@cio56699.news.n8n.io>
+Received: from v523.v56f0a4e3.use4.send.mailgun.net (v523.v56f0a4e3.use4.send.mailgun.net. [161.38.193.23])
+        by mx.google.com with UTF8SMTPS id 6a1803df08f44-91c47dbc383si125503656d6.639.2026.10.27.08.22.36
+        for <sarainspire05@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Tue, 27 Oct 2026 08:22:37 -0700 (PDT)
+Received-SPF: pass (google.com: domain of postmaster@cio56699.news.n8n.io designates 161.38.193.23 as permitted sender) client-ip=161.38.193.23;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@cio56699.news.n8n.io header.s=pic header.b=xCM3FMBY;
+       dkim=pass header.i=@mailgun.org header.s=mg header.b=eyRgoVtP;
+       spf=pass (google.com: domain of postmaster@cio56699.news.n8n.io designates 161.38.193.23 as permitted sender) smtp.mailfrom=postmaster@cio56699.news.n8n.io;
+       dmarc=pass (p=REJECT sp=QUARANTINE dis=NONE) header.from=n8n.io
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=cio56699.news.n8n.io; q=dns/txt; s=pic; t=1793114556; x=1793121756;
+ h=Message-Id: List-Unsubscribe: List-Unsubscribe-Post: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Date: X-Feedback-Id: Sender;
+ bh=rltJNVpm8ezZhpWQOA2ASaHttOLRaJGTqg6Np3YYSjw=;
+ b=xCM3FMBY8DbP3Zb/TLf6x2oQnmYTATxRRq1WGrpYBYxCnQqYsz6jaXsDafUn9dSKolFXIMXmPm8xhnyA2dDZBay/cQsOtZBSEZZ9j0vkIMdOtpUx+8p7M7eWqusXl2xHxSva01gvzuYWrTUc3PaTpELoaEMVKzWlIZUonf7fkX3WSpEtYgcFUJMLC03DUTp1fm/T8ynwfqVxQCYdT6PGEKS9GhHPOyhcaB8lIWYSlVRrhMWpRI8BdTgzt6T4Iv3eHNzDbwtcFpxLIxPZ7PJTHgORJfCQ+0aOFtUh7fIUxn9ZF07hkQ/EcaVMXszlV4HDI4OUQs3nLH//vdwKbG4QbQ==
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=mailgun.org; q=dns/txt; s=mg; t=1793114556; x=1793121756;
+ h=Message-Id: List-Unsubscribe: List-Unsubscribe-Post: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Date: X-Feedback-Id: Sender;
+ bh=rltJNVpm8ezZhpWQOA2ASaHttOLRaJGTqg6Np3YYSjw=;
+ b=eyRgoVtPBz0DnB5Rr+p7ZXKZKOMAZYXxPPkHUP3eOKji+r2zq7OJV/ndtKBM4aImIfxs73N/VIgA3yzsd0DGCh1/Ed6nVt+n146F0wWRDPloGSKH4MKQoZjNu/X5dJ/O+kAhDmMZq7k9eeznqke8o8Qow+VqccWJ7XWPDbUMagU=
+X-Mailgun-Sid: WyIzMDAzYyIsInNhcmFpbnNwaXJlMDVAZ21haWwuY29tIiwiOGJlYjRiIl0=
+X-Feedback-Id: postmaster@cio56699.news.n8n.io::62ab1593cd4716d107304cc1:mailgun
+Received: by c490cfd09ff99bf85ab8316163741a2b5f98c3e89ba45abff4d64ffc56a1b5c8 with HTTP
+ id 6ae0c1bc20c84d182cd077d9; Tue, 27 Oct 2026 15:22:36 GMT
+X-Mailgun-Sending-Ip: 161.38.193.23
+Date: Tue, 27 Oct 2026 15:22:36 +0000
+Mime-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="b068a759aae77acd1faaa0824d359a74df68fca0045ea33d9637dfa8ff30"
+Subject: =?UTF-8?q?Re-live_the_In_The_Loop_highlights_=F0=9F=8E=AC?=
+From: Bart at n8n <bart@news.n8n.io>
+To: sarainspire05@gmail.com
+X-Mailgun-Track-Clicks: false
+X-Mailgun-Track-Opens: false
+X-Mailgun-Dkim: true
+X-Mailgun-Native-Send: true
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-Mailer: Customer.io (dgSi2gUDAMejvQnGo70JAaF909_ayclFU1dkV7C66Q==;
+ +https://whatis.customeriomail.com)
+X-Report-Abuse-To: badactor@customer.io
+List-Unsubscribe: <mailto:32.MRTVG2JSM5KUIQKNMVVHMULOI5XTOMCKIFQUMOJQHFPWC6LDNRDFKMLENNLDOQZWGZIT2PI=@unsubscribe2.customer.io>,
+ <https://email.news.n8n.io/unsubscribe/dgSi2gUDAMejvQnGo70JAaF909_ayclFU1dkV7C66Q==>
+X-Mailgun-Variables: {"email_id": "dgSi2gUDAMejvQnGo70JAaF909_ayclFU1dkV7C66Q=="}
+Message-Id: <20261027152236.879f45377e599ff6@cio56699.news.n8n.io>
+
+--b068a759aae77acd1faaa0824d359a74df68fca0045ea33d9637dfa8ff30
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset="utf-8"
+
+Plus: join our weekly community challenge, why we changed the n8n logo, and=
+ jobs at n8n
+
+n8n ( https://n8n.io )
+
+Hi Saranyaa
+
+Notice some changes?=C2=A0=F0=9F=98=89 n8n underwent a rebrand! I'm linking=
+ to a post below that explains the story behind our new logo.
+
+In The Loop 2026 was almost two weeks ago, and I=E2=80=99m still taking it =
+all in.=C2=A0If you were there, thank you for making our conference a succe=
+ss. I almost lost my voice from speaking to so many of you. If you couldn=
+=E2=80=99t make it, we will share the session recordings soon.
+
+Back to the usual programming: read on for an explainer on the Community Ed=
+ition license (one of our most frequently asked questions), a community eve=
+nt with n8n=E2=80=99s Boston team, new vacancies at n8n, and more=E2=80=A6
+
+Enjoy!
+
+Bart Velduizen
+Head of Community
+
+-------------------------------------
+Re-live the In The Loop highlights =F0=9F=8E=AC
+-------------------------------------
+
+2 days, 90+ speakers, 4 stages, 65+ sessions. Talks, nodes bingo, and discu=
+ssions about workflows that could have gone on for days. The energy in the =
+room was palpable, and the inspiration is here to stay.
+
+Watch the conference highlights at the link below, you might even see yours=
+elf in the video!
+
+Watch now ( https://youtu.be/e7KEDZxLGK4 )
+
+-----------------------
+More from the community
+-----------------------
+
+( https://community.n8n.io/t/our-brand-refresh-and-why-the-logo-changed/323=
+036 )
+
+Rebraaaaand ( https://community.n8n.io/t/our-brand-refresh-and-why-the-logo=
+-changed/323036 )
+
+Things are looking a bit different over here. Our brand got a refresh and t=
+he logo changed. Discover why the new brand builds on what already makes n8=
+n, n8n.
+
+Read more ( https://community.n8n.io/t/our-brand-refresh-and-why-the-logo-c=
+hanged/323036 )
+
+( https://community.n8n.io/t/community-weekly-challenge-07-the-exception-de=
+sk-is-live/324699 )
+
+Community weekly challenge ( https://community.n8n.io/t/community-weekly-ch=
+allenge-07-the-exception-desk-is-live/324699 )
+
+We're running a new challenge over on the n8n Community Forum. Solve an int=
+eresting new automation problem every Monday to improve your n8n skills!
+
+Join this week's challenge ( https://community.n8n.io/t/community-weekly-ch=
+allenge-07-the-exception-desk-is-live/324699 )
+
+( https://docs.n8n.io/n8n-community-license/community-license/license-faq )
+
+Community Edition license explainer ( https://docs.n8n.io/n8n-community-lic=
+ense/community-license/license-faq )
+
+We often get asked =E2=80=9CDoes the Community Edition license allow me to =
+do XYZ?=E2=80=9D This new clear, plain-language explainer should answer eve=
+rything.
+
+Read the License FAQ ( https://docs.n8n.io/n8n-community-license/community-=
+license/license-faq )
+
+-----------------
+Featured template
+-----------------
+
+( https://n8n.io/workflows/11879-generate-comprehensive-client-brief-report=
+s-with-llama-3-ai-and-google-workspace/ )
+
+Generate client reports with Llama & Google Workspace ( https://n8n.io/work=
+flows/11879-generate-comprehensive-client-brief-reports-with-llama-3-ai-and=
+-google-workspace/ )
+
+Uploading a file to Drive triggers this workflow by DigiMetaLab ( https://n=
+8n.io/creators/digimetalab/ ). It researches the industry, sends your team =
+a report, and emails your account manager the highlights.
+
+Read more ( https://n8n.io/workflows/11879-generate-comprehensive-client-br=
+ief-reports-with-llama-3-ai-and-google-workspace/ )
+
+----------------
+Community events
+----------------
+
+( https://luma.com/xzc5x2wf )
+
+n8n=E2=80=99s Autom8 Boston ( https://luma.com/xzc5x2wf )
+
+Thu 29 Oct, 5.30-7.30pm local time
+
+The Boston n8n team is excited to meet the local community. Live demos, net=
+working, snacks and drinks: we'll welcome you in style.
+
+Sign up now ( https://luma.com/xzc5x2wf )
+
+( https://luma.com/n8n-z337 )
+
+London Show & Tell ( https://luma.com/n8n-z337 )
+
+Thu 5 Nov, 6-9.30pm local time
+
+Let=E2=80=99s automate the thing you keep putting off. Bring your half-buil=
+t workflows: we'll work together to get them to a working state, and we'll =
+share real-world use cases.
+
+Register ( https://luma.com/n8n-z337 )
+
+( https://luma.com/n8n-px91 )
+
+Barcelona Meetup ( https://luma.com/n8n-px91 )
+
+Wed 4 Nov, 6-7.30pm local time
+
+Discover how to implement n8n in different industries and business models, =
+from architecture to deploying in demanding client environments.
+
+Don't miss out ( https://luma.com/n8n-px91 )
+
+Forward Deployed Engineer ( https://jobs.ashbyhq.com/n8n/98dc8c86-b135-4803=
+-8044-1d6f6a631aa8 )
+
+US East Coast ( https://jobs.ashbyhq.com/n8n/98dc8c86-b135-4803-8044-1d6f6a=
+631aa8 )
+
+=E2=86=92 ( https://jobs.ashbyhq.com/n8n/98dc8c86-b135-4803-8044-1d6f6a631a=
+a8 )
+
+Senior Customer Success Manager (German Speaking) ( https://jobs.ashbyhq.co=
+m/n8n/0b21fdb3-006f-4cd3-98b1-68c33f5286fa )
+
+Europe ( https://jobs.ashbyhq.com/n8n/0b21fdb3-006f-4cd3-98b1-68c33f5286fa =
+)
+
+=E2=86=92 ( https://jobs.ashbyhq.com/n8n/0b21fdb3-006f-4cd3-98b1-68c33f5286=
+fa )
+
+Agentic Engineering Platform Engineer (DevXP) ( https://jobs.ashbyhq.com/n8=
+n/1af7a193-334d-4d5c-b45d-250122d9c3f1?embed=3Djs&customCssUrl=3Dhttps%3A%2=
+F%2Fn8n.io%2Fassets%2Fcss%2Fashbyhq-preview.css )
+
+Europe ( https://jobs.ashbyhq.com/n8n/1af7a193-334d-4d5c-b45d-250122d9c3f1?=
+embed=3Djs&customCssUrl=3Dhttps%3A%2F%2Fn8n.io%2Fassets%2Fcss%2Fashbyhq-pre=
+view.css )
+
+=E2=86=92 ( https://jobs.ashbyhq.com/n8n/1af7a193-334d-4d5c-b45d-250122d9c3=
+f1?embed=3Djs&customCssUrl=3Dhttps%3A%2F%2Fn8n.io%2Fassets%2Fcss%2Fashbyhq-=
+preview.css )
+
+LinkedIn ( https://www.linkedin.com/company/n8n/ )
+Discord ( https://discord.gg/n8n )
+YouTube ( https://www.youtube.com/c/n8n-io )
+GitHub ( https://github.com/n8n-io/n8n )
+
+Automate without limits
+
+n8n GmbH, Novalisstra=C3=9Fe 10, 10115 Berlin, Germany ( https://www.google=
+=2Ecom/maps/search/?api=3D1&query=3Dn8n%2=
+0GmbH%2C%20Novalisstra%C3%9Fe%2010%2=
+C%2010115%20Berlin%2C%20Germany )
+=C2=A92026 n8n GmbH, All rights reserved
+
+View email in browser ( https://track.customer.io/deliveries/dgSi2gUDAMejvQ=
+nGo70JAaF909_ayclFU1dkV7C66Q=3D=3D ) =C2=B7 Subscription preferences ( http=
+s://track.customer.io/manage_subscription_preferences/dgSi2gUDAMejvQnGo70JA=
+aF909_ayclFU1dkV7C66Q=3D=3D ) =C2=B7 Privacy policy ( https://n8n.io/legal/=
+privacy/ )
+
+This email was sent to sarainspire05@gmail.com because you opted in when yo=
+u signed up for an n8n account, signed up through our website, or signed up=
+ at an event.
+--b068a759aae77acd1faaa0824d359a74df68fca0045ea33d9637dfa8ff30
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset="utf-8"
+
+<!DOCTYPE html><html lang=3D"und" dir=3D"auto" xmlns:v=3D"urn:schemas-micro=
+soft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:office"><head>
+      <meta charset=3D"utf-8"/>
+      <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge"/>
+      <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scal=
+e=3D1, user-scalable=3Dyes"/>
+      <meta name=3D"format-detection" content=3D"telephone=3Dno, date=3Dno,=
+ address=3Dno, email=3Dno, url=3Dno"/>
+      <meta name=3D"x-apple-disable-message-reformatting"/>
+      <meta name=3D"color-scheme" content=3D"normal"/>
+      <meta name=3D"supported-color-schemes" content=3D"normal"/>
+      <title>Re-live the In The Loop highlights =F0=9F=8E=AC</title>
+      <!--[if mso]>
+        <noscript>
+          <xml>
+            <o:OfficeDocumentSettings>
+              <o:PixelsPerInch>96</o:PixelsPerInch>
+            </o:OfficeDocumentSettings>
+          </xml>
+        </noscript>
+      <![endif]-->
+      <style>
+        :root {
+          color-scheme: normal;
+          supported-color-schemes: normal;
+        }
+      </style>
+      <style>
+        .x-wrapper {
+          -webkit-font-smoothing: antialiased;
+          -moz-osx-font-smoothing: grayscale;
+        }
+        a[x-apple-data-detectors]{
+          word-break:normal;
+        }
+      </style>
+      <style>
+        body {
+          margin: 0;
+          padding:0 !important;
+        }
+        table.mso {
+          mso-cellspacing: 0;
+          padding: 0;
+          font-size: medium;
+          line-height: 150%;
+          font-family: Helvetica, Arial, sans-serif;
+        }
+        table.mso td{
+          vertical-align: top;
+        }
+        h1,h2,h3,h4,h5,h6,p,li,td{mso-hyphenate: none;}
+        strong, b { font-weight: 700; }
+      </style>
+      <style>.c1x30091{max-width:100% !important;}.covbl52{mso-ansi-font-si=
+ze:0;}@media (min-width: 600px) { .c1qgagc3{padding:24px 48px !important;} =
+=2Ec1r3r8vz{padding:32px 48px 12px !imp=
+ortant;} .c1cd7btz{padding:8px 24px !i=
+mportant;} .c19rjfrm{padding:24px 24px 12px !important;} .c1rnacrt{padding:=
+8px 24px 24px !important;} .crshkmt{padding:24px 24px 40px !important;} }/*=
+ Image items stack on mobile: image, then title, then text. Icon items stay=
+ side by side.
+     Clients without media query support keep the desktop layout (image 138=
+px beside the text).
+     The image tag itself is a fixed 138px (Outlook for Windows ignores col=
+umn widths); mobile overrides it to full width. */
+  @media (max-width: 480px) {
+    .nb-it-media-image, .nb-it-body-image { display: block !important; widt=
+h: 100% !important; }
+    .nb-it-gap-image { display: none !important; }
+    .nb-it-body-image { padding-top: 16px !important; }
+    .nb-it-media-image img { width: 100% !important; max-width: 100% !impor=
+tant; height: auto !important; }
+  }u+.body img+div>span>button{display: none;}/* Dot grid is desktop-only. =
+Clients without media query support keep it (Outlook desktop never shows it=
+). */
+  @media (max-width: 480px) {
+    .nb-header-grid { background-image: none !important; }
+  }</style><style data-isolated=3D"thunderbird" media=3D"(min-width: 600px)=
+">
+=2Emoz-text-html .c1qgagc3{padding:24px 48px !important;}
+=2Emoz-text-html .c1r3r8vz{padding:32px 48px 12px !important;}
+=2Emoz-text-html .c1cd7btz{padding:8px 24px !important;}
+=2Emoz-text-html .c19rjfrm{padding:24px 24px 12px !important;}
+=2Emoz-text-html .c1rnacrt{padding:8px 24px 24px !important;}
+=2Emoz-text-html .crshkmt{padding:24px 2=
+4px 40px !important;}</style></head>
+    <body class=3D"body" style=3D"background: #fefefe;">
+      <div role=3D"article" aria-roledescription=3D"email" aria-label=3D"Re=
+-live the In The Loop highlights =F0=9F=8E=AC" lang=3D"und" dir=3D"auto" st=
+yle=3D"font-size: max(16px, 1rem);color: #191919; background: #fefefe; line=
+-height: 1.5; mso-line-height-alt: 150%; font-family: Helvetica, Arial, san=
+s-serif; word-break: normal; word-wrap: normal; word-spacing: normal;" clas=
+s=3D"x-wrapper"><div style=3D"display: none">Plus: join our weekly communit=
+y challenge, why we changed the n8n logo, and jobs at n8n =E2=80=87=CD=8F =
+=E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=
+=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=
+=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=
+=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=
+=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =
+=E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=
+=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=
+=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=
+=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=
+=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =
+=E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=
+=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=
+=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=
+=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=
+=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =
+=E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=
+=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=
+=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=
+=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=
+=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =
+=E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=
+=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=
+=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=
+=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=87=CD=8F =E2=80=
+=87=CD=8F =E2=80=87=CD=8F =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=
+=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =C2=AD =
+=C2=AD=C2=A0</div>
+       =20
+         =20
+  <div>
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td></td><td style=3D"width: 600px; background: #fafafa;">
+        <![endif]--><!--[if !true]><! --><div style=3D"max-width: 600px; ma=
+rgin-left: auto; margin-right: auto;">
+        <div style=3D"background: #fafafa;">
+          <!-- <![endif]--><div style=3D"overflow: auto;">
+           =20
+     =20
+    <div class=3D"nb-header-grid">
+    <!-- Figma 2.0 header: logo only, 24/48 padding desktop, 24/32 mobile. =
+No pill. -->
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td style=3D"padding: 24px 48px;">
+        <![endif]-->
+       =20
+          <div style=3D"padding: 24px 32px; overflow: auto;" class=3D"c1qga=
+gc3">
+           =20
+   =20
+  <div style=3D"margin: 0; text-align: left;" class=3D"covbl52">
+  <a href=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1l=
+anZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Imh0dHBzOi8vbjhuLml=
+vIiwiaW50ZXJuYWwiOiJhMmRhMDU5NjA1YTY4ZjAxYzdhM2JkMDkiLCJsaW5rX2lkIjoyNH0/d3=
+3d11f6d66787428b92c62d5b25e5965009e3774a480736727e897175b554ba" style=3D"te=
+xt-decoration: none; display: inline-block;">
+     =20
+     =20
+       =20
+          <img class=3D"c1x30091" src=3D"https://guidelines.n8n.design/down=
+loads/logo/lockup/n8n-logo-black-accent.png" alt=3D"n8n" width=3D"80" style=
+=3D"vertical-align: middle; max-width: 100%; width: 80px;"/>
+       =20
+        </a></div>
+ =20
+   =20
+          </div>
+         =20
+     =20
+        <!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+    </div>
+ =20
+   =20
+          </div>
+          <!--[if !true]><! --></div>
+      </div>
+        <!-- <![endif]--><!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+  </div>
+ =20
+  <div>
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td></td><td style=3D"width: 600px; background: #fafafa; padding: 32p=
+x 48px 12px;">
+        <![endif]--><!--[if !true]><! --><div style=3D"max-width: 600px; ma=
+rgin-left: auto; margin-right: auto;">
+        <div style=3D"background: #fafafa;">
+          <!-- <![endif]--><div style=3D"padding: 32px 32px 12px; overflow:=
+ auto;" class=3D"c1r3r8vz">
+           =20
+     =20
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td style=3D"background: #fafafa;">
+        <![endif]--><!--[if !true]><! -->
+        <div style=3D"background: #fafafa;">
+          <!-- <![endif]--><div style=3D"overflow: auto;">
+           =20
+     =20
+ =20
+  <p style=3D"margin: 16px 0;"><strong>Hi Saranyaa</strong></p>
+ =20
+ =20
+  <p style=3D"margin: 16px 0;">Notice some changes?=C2=A0=F0=9F=98=89 n8n u=
+nderwent a rebrand! I'm linking to a post below that explains the story beh=
+ind our new logo.</p>
+ =20
+ =20
+  <p style=3D"color: #191919; font-size: 16px; line-height: 1.5; mso-line-h=
+eight-alt: 150%; font-family: Helvetica, Arial, sans-serif; font-weight: 40=
+0; margin: 0 0 12px;" class=3D"nb-text">In The Loop 2026 was almost two wee=
+ks ago, and I=E2=80=99m still taking it all in.=C2=A0If you were there, tha=
+nk you for making our conference a success. I almost lost my voice from spe=
+aking to so many of you. If you couldn=E2=80=99t make it, we will share the=
+ session recordings soon.</p>
+ =20
+ =20
+  <p style=3D"color: #191919; font-size: 16px; line-height: 1.5; mso-line-h=
+eight-alt: 150%; font-family: Helvetica, Arial, sans-serif; font-weight: 40=
+0; margin: 0 0 12px;" class=3D"nb-text">Back to the usual programming: read=
+ on for an explainer on the Community Edition license (one of our most freq=
+uently asked questions), a community event with n8n=E2=80=99s Boston team, =
+new vacancies at n8n, and more=E2=80=A6</p>
+ =20
+ =20
+  <p style=3D"margin: 16px 0;">Enjoy!</p>
+ =20
+ =20
+  <p style=3D"margin: 16px 0;">Bart Velduizen<br/>Head of Community</p>
+ =20
+   =20
+          </div>
+          <!--[if !true]><! --></div>
+     =20
+        <!-- <![endif]--><!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+ =20
+   =20
+          </div>
+          <!--[if !true]><! --></div>
+      </div>
+        <!-- <![endif]--><!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+  </div>
+ =20
+  <div>
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td></td><td style=3D"width: 600px; background: #fafafa; padding: 8px=
+ 24px;">
+        <![endif]--><!--[if !true]><! --><div style=3D"max-width: 600px; ma=
+rgin-left: auto; margin-right: auto;">
+        <div style=3D"background: #fafafa;">
+          <!-- <![endif]--><div style=3D"padding: 8px 16px; overflow: auto;=
+" class=3D"c1cd7btz">
+           =20
+     =20
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td style=3D"background: #f1f1f1; padding: 24px 24px 12px;">
+        <![endif]--><!--[if !true]><! -->
+        <div style=3D"background: #f1f1f1; border-radius: 24px;">
+          <!-- <![endif]--><div style=3D"padding: 24px 16px 12px; overflow:=
+ auto;" class=3D"c19rjfrm">
+           =20
+     =20
+ =20
+  <h2 style=3D"color: #191919; font-size: 24px; line-height: 1.167; mso-lin=
+e-height-alt: 117%; font-family: Helvetica, Arial, sans-serif; font-weight:=
+ 400; margin: 0 0 8px;">Re-live the In The Loop highlights =F0=9F=8E=AC</h2=
+>
+ =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%; margin-top: 0; margin-bottom: 12px;"
+  >
+    <tr>
+      <td style=3D"width: 0;"></td><td style=3D"padding: 8px 0;">
+        <![endif]--><!--[if !true]><! --><div style=3D"margin: 0 0 12px;">
+       =20
+          <!-- <![endif]--><div style=3D"padding: 8px 0; overflow: auto;">
+           =20
+   =20
+  <div style=3D"margin: 0; text-align: left;" class=3D"covbl52"><span style=
+=3D"display: inline-block; vertical-align: middle; width: 100%;">
+  <span style=3D"border: 0px solid #d6d6d6; display: block; border-radius: =
+12px; overflow: hidden;">
+     =20
+     =20
+        <!--[if !mso]><! -->
+          <img class=3D"c1x30091" src=3D"https://userimg-assets.customeriom=
+ail.com/images/client-env-93474/01M5HWNF2QA75MHXP1AX0ETN2K.jpg" alt=3D"" wi=
+dth=3D"" style=3D"vertical-align: middle; width: 100%;"/>
+       =20
+        <!-- <![endif]--><!--[if mso]>
+          <img
+            class=3D"c1x30091"
+            src=3D"https://userimg-assets.customeriomail.com/images/client-=
+env-93474/01M5HWNF2QA75MHXP1AX0ETN2K.jpg"
+            alt=3D""
+            width=3D"504"
+           =20
+            style=3D"vertical-align: middle; width: 100%;"
+          >
+        <![endif]--></span></span></div>
+ =20
+          </div>
+          <!--[if !true]><! -->
+      </div>
+        <!-- <![endif]--><!--[if true]></td>
+      <td style=3D"width: 0;"></td><td></td></tr>
+  </table>
+  <![endif]-->
+ =20
+  <p style=3D"margin: 16px 0;">2 days, 90+ speakers, 4 stages, 65+ sessions=
+=2E Talks, nodes bingo, and discussions=
+ about workflows that could have gone=20=
+on for days. The energy in the room was palpable, and the inspiration is he=
+re to stay.</p>
+ =20
+ =20
+  <p style=3D"margin: 16px 0;">Watch the conference highlights at the link =
+below, you might even see yourself in the video!</p>
+ =20
+<!-- x-wrap puts half its gap (6px) above and below the buttons, so 2px pad=
+ding + 6 =3D Figma's 8px above, and 6 + 6px margin =3D the 12px slot gap be=
+low. -->
+ =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%; margin-top: 0; margin-bottom: 6px;"
+  >
+    <tr>
+      <td style=3D"width: 0;"></td><td style=3D"padding: 2px 0px 12px;">
+        <![endif]--><!--[if !true]><! --><div style=3D"margin: 0 0 6px;">
+       =20
+          <!-- <![endif]--><div style=3D"font-size: 0; mso-line-height-alt:=
+ 100%; text-align: left; padding: 2px 0px 12px; overflow: auto;">
+           =20
+   =20
+  <span style=3D"display: inline-block; margin: 6px 12px 6px 0; font-size: =
+14px;">
+   =20
+      <a class=3D"c1tuz7x0" href=3D"https://email.news.n8n.io/e/c/eyJlbWFpb=
+F9pZCI6ImRnU2kyZ1VEQU1lanZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJl=
+ZiI6Imh0dHBzOi8veW91dHUuYmUvZTdLRURaeExHSzQiLCJpbnRlcm5hbCI6ImEyZGEwNTk2MDV=
+hNjhmMDFjN2EzYmQwOSIsImxpbmtfaWQiOjE0OTM3fQ/6d93b57d3888e74d1c9a0a5e675188f=
+ca8f7f37f62f8a54edac176bba179357b" style=3D"display: inline-block; mso-padd=
+ing-alt: 0; color: #191919; font-family: 'Menlo', 'Roboto Mono', monospace;=
+ font-weight: 400; text-decoration: none; line-height: 1.286; mso-line-heig=
+ht-alt: 129%; letter-spacing: 0.04em; text-transform: uppercase; text-align=
+: center; background: #ffbcca; border-radius: 400px; text-underline-color: =
+#ffbcca; vertical-align: middle;"><!--[if mso]><i
+            hidden
+            style=3D"mso-font-width: 171.43%; mso-text-raise: 228.58%;"
+            >=E2=80=8B=E2=80=83</i
+          ><![endif]--><span style=3D"mso-text-raise: 114.29%; padding: 16p=
+x 24px; display: inline-block;"><span>Watch now</span></span><!--[if mso]><=
+i hidden style=3D"mso-font-width: 171.43%;"
+            >=E2=80=83=E2=80=8B</i
+          ><![endif]--></a><!--[if mso]><i hidden style=3D"mso-font-width: =
+85.71%;"
+        >=E2=80=8B=E2=80=83</i
+      ><![endif]--></span>
+ =20
+          </div>
+          <!--[if !true]><! -->
+      </div>
+        <!-- <![endif]--><!--[if true]></td>
+      <td style=3D"width: 0;"></td><td></td></tr>
+  </table>
+  <![endif]-->
+   =20
+          </div>
+          <!--[if !true]><! --></div>
+     =20
+        <!-- <![endif]--><!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+ =20
+   =20
+          </div>
+          <!--[if !true]><! --></div>
+      </div>
+        <!-- <![endif]--><!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+  </div>
+ =20
+  <div>
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td></td><td style=3D"width: 600px; background: #fafafa; padding: 8px=
+ 24px;">
+        <![endif]--><!--[if !true]><! --><div style=3D"max-width: 600px; ma=
+rgin-left: auto; margin-right: auto;">
+        <div style=3D"background: #fafafa;">
+          <!-- <![endif]--><div style=3D"padding: 8px 16px; overflow: auto;=
+" class=3D"c1cd7btz">
+           =20
+     =20
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td style=3D"background: #f1f1f1; padding: 24px 24px 12px;">
+        <![endif]--><!--[if !true]><! -->
+        <div style=3D"background: #f1f1f1; border-radius: 24px;">
+          <!-- <![endif]--><div style=3D"padding: 24px 16px 12px; overflow:=
+ auto;" class=3D"c19rjfrm">
+           =20
+     =20
+ =20
+  <h2 style=3D"color: #191919; font-size: 24px; line-height: 1.167; mso-lin=
+e-height-alt: 117%; font-family: Helvetica, Arial, sans-serif; font-weight:=
+ 400; margin: 0 0 8px;">More from the community</h2>
+ =20
+  <!-- Figma: no wrapper spacing. Each item carries 8px padding top/bottom =
++ the 12px slot gap, so 20px above/below the block and 28px between items. =
+-->
+ =20
+ =20
+   =20
+     =20
+       =20
+       =20
+          <div style=3D"overflow: auto;">
+           =20
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td style=3D"padding: 18px 0px;">
+        <![endif]-->
+       =20
+          <div style=3D"padding: 18px 0px; overflow: auto;">
+           =20
+    <!-- One layout for both types, so the text is a single slot. Image ite=
+ms stack on mobile; icon items don't. -->
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=
+=3D"0" width=3D"100%" style=3D"border-collapse:collapse;">
+      <tbody><tr>
+        <td class=3D"nb-it-media-image" width=3D"138" valign=3D"top" style=
+=3D"width: 138px;">
+         =20
+  <div style=3D"margin: 0; text-align: left;" class=3D"covbl52"><span style=
+=3D"display: inline-block; vertical-align: middle; width: 138px; max-width:=
+ 100%;">
+  <a href=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1l=
+anZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Imh0dHBzOi8vY29tbXV=
+uaXR5Lm44bi5pby90L291ci1icmFuZC1yZWZyZXNoLWFuZC13aHktdGhlLWxvZ28tY2hhbmdlZC=
+8zMjMwMzYiLCJpbnRlcm5hbCI6ImEyZGEwNTk2MDVhNjhmMDFjN2EzYmQwOSIsImxpbmtfaWQiO=
+jE0MjMyfQ/d66c31021d3fc81874b93ac0d96eb38da43e221dfda10e44285b6fa494273ca0"=
+ style=3D"text-decoration: none; border: 0px solid #d6d6d6; display: block;=
+ border-radius: 12px; overflow: hidden;">
+     =20
+     =20
+       =20
+          <img class=3D"c1x30091" src=3D"https://userimg-assets.customeriom=
+ail.com/images/client-env-93474/01M5VPJBR7MP93FG50WNM8S8SF.png" alt=3D"" wi=
+dth=3D"138" style=3D"vertical-align: middle; max-width: 100%; width: 138px;=
+"/>
+       =20
+        </a></span></div>
+  </td>
+        <td class=3D"nb-it-gap-image" width=3D"16" style=3D"width:16px;font=
+-size:0;line-height:0;">=C2=A0</td>
+        <td class=3D"nb-it-body-image" valign=3D"top">
+         =20
+ =20
+  <p style=3D"color: #191919; font-size: 16px; line-height: 1.375; mso-line=
+-height-alt: 138%; font-family: Helvetica, Arial, sans-serif; font-weight: =
+700; margin: 0 0 4px;"><a class=3D"inline-link-nb-link-title-3ayv7i" href=
+=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1lanZRbkdvN=
+zBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Imh0dHBzOi8vY29tbXVuaXR5Lm44=
+bi5pby90L291ci1icmFuZC1yZWZyZXNoLWFuZC13aHktdGhlLWxvZ28tY2hhbmdlZC8zMjMwMzY=
+iLCJpbnRlcm5hbCI6ImEyZGEwNTk2MDVhNjhmMDFjN2EzYmQwOSIsImxpbmtfaWQiOjE0MjMyfQ=
+/d66c31021d3fc81874b93ac0d96eb38da43e221dfda10e44285b6fa494273ca0" style=3D=
+"color: #191919;
+font-weight: 700;
+text-decoration: none">Rebraaaaand</a></p>
+ =20
+          <!-- Subtext: paragraph size and weight (14/20 regular), secondar=
+y grey. Same gap below it as below the title. -->
+         =20
+ =20
+  <p style=3D"color: #191919; font-size: 14px; line-height: 1.429; mso-line=
+-height-alt: 143%; font-family: Helvetica, Arial, sans-serif; margin: 0;" c=
+lass=3D"nb-text">Things are looking a bit different over here. Our brand go=
+t a refresh and the logo changed. Discover why the new brand builds on what=
+ already makes n8n, n8n.</p>
+ =20
+         =20
+ =20
+  <p style=3D"font-size: 14px; line-height: 1.429; mso-line-height-alt: 143=
+%; font-family: Helvetica, Arial, sans-serif; margin: 4px 0 0;"><a class=3D=
+"inline-link-nb-link-rz6vlf" href=3D"https://email.news.n8n.io/e/c/eyJlbWFp=
+bF9pZCI6ImRnU2kyZ1VEQU1lanZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJ=
+lZiI6Imh0dHBzOi8vY29tbXVuaXR5Lm44bi5pby90L291ci1icmFuZC1yZWZyZXNoLWFuZC13aH=
+ktdGhlLWxvZ28tY2hhbmdlZC8zMjMwMzYiLCJpbnRlcm5hbCI6ImEyZGEwNTk2MDVhNjhmMDFjN=
+2EzYmQwOSIsImxpbmtfaWQiOjE0MjMyfQ/d66c31021d3fc81874b93ac0d96eb38da43e221df=
+da10e44285b6fa494273ca0" style=3D"color: #191919;
+font-weight: 400;
+text-decoration: underline">Read more</a></p>
+  </td>
+      </tr>
+    </tbody></table>
+ =20
+          </div>
+         =20
+     =20
+        <!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td style=3D"padding: 18px 0px;">
+        <![endif]-->
+       =20
+          <div style=3D"padding: 18px 0px; overflow: auto;">
+           =20
+    <!-- One layout for both types, so the text is a single slot. Image ite=
+ms stack on mobile; icon items don't. -->
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=
+=3D"0" width=3D"100%" style=3D"border-collapse:collapse;">
+      <tbody><tr>
+        <td class=3D"nb-it-media-image" width=3D"138" valign=3D"top" style=
+=3D"width: 138px;">
+         =20
+  <div style=3D"margin: 0; text-align: left;" class=3D"covbl52"><span style=
+=3D"display: inline-block; vertical-align: middle; width: 138px; max-width:=
+ 100%;">
+  <a href=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1l=
+anZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Imh0dHBzOi8vY29tbXV=
+uaXR5Lm44bi5pby90L2NvbW11bml0eS13ZWVrbHktY2hhbGxlbmdlLTA3LXRoZS1leGNlcHRpb2=
+4tZGVzay1pcy1saXZlLzMyNDY5OSIsImludGVybmFsIjoiYTJkYTA1OTYwNWE2OGYwMWM3YTNiZ=
+DA5IiwibGlua19pZCI6MTQ5NDJ9/5c5e2d04fa4cc65b18a639ca40efc36d3e87df427573176=
+35c78f6d5f47747cf" style=3D"text-decoration: none; border: 0px solid #d6d6d=
+6; display: block; border-radius: 12px; overflow: hidden;">
+     =20
+     =20
+       =20
+          <img class=3D"c1x30091" src=3D"https://userimg-assets.customeriom=
+ail.com/images/client-env-93474/01M5WGQYDQ41K435G9YKM5ZEWP.png" alt=3D"" wi=
+dth=3D"138" style=3D"vertical-align: middle; max-width: 100%; width: 138px;=
+"/>
+       =20
+        </a></span></div>
+  </td>
+        <td class=3D"nb-it-gap-image" width=3D"16" style=3D"width:16px;font=
+-size:0;line-height:0;">=C2=A0</td>
+        <td class=3D"nb-it-body-image" valign=3D"top">
+         =20
+ =20
+  <p style=3D"color: #191919; font-size: 16px; line-height: 1.375; mso-line=
+-height-alt: 138%; font-family: Helvetica, Arial, sans-serif; font-weight: =
+700; margin: 0 0 4px;"><a class=3D"inline-link-nb-link-title-3ayv7i" href=
+=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1lanZRbkdvN=
+zBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Imh0dHBzOi8vY29tbXVuaXR5Lm44=
+bi5pby90L2NvbW11bml0eS13ZWVrbHktY2hhbGxlbmdlLTA3LXRoZS1leGNlcHRpb24tZGVzay1=
+pcy1saXZlLzMyNDY5OSIsImludGVybmFsIjoiYTJkYTA1OTYwNWE2OGYwMWM3YTNiZDA5IiwibG=
+lua19pZCI6MTQ5NDJ9/5c5e2d04fa4cc65b18a639ca40efc36d3e87df42757317635c78f6d5=
+f47747cf" style=3D"color: #191919;
+font-weight: 700;
+text-decoration: none">Community weekly challenge</a></p>
+ =20
+          <!-- Subtext: paragraph size and weight (14/20 regular), secondar=
+y grey. Same gap below it as below the title. -->
+         =20
+ =20
+  <p style=3D"color: #191919; font-size: 14px; line-height: 1.429; mso-line=
+-height-alt: 143%; font-family: Helvetica, Arial, sans-serif; margin: 0;" c=
+lass=3D"nb-text">We're running a new challenge over on the n8n Community Fo=
+rum. Solve an interesting new automation problem every Monday to improve yo=
+ur n8n skills!</p>
+ =20
+         =20
+ =20
+  <p style=3D"font-size: 14px; line-height: 1.429; mso-line-height-alt: 143=
+%; font-family: Helvetica, Arial, sans-serif; margin: 4px 0 0;"><a class=3D=
+"inline-link-nb-link-rz6vlf" href=3D"https://email.news.n8n.io/e/c/eyJlbWFp=
+bF9pZCI6ImRnU2kyZ1VEQU1lanZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJ=
+lZiI6Imh0dHBzOi8vY29tbXVuaXR5Lm44bi5pby90L2NvbW11bml0eS13ZWVrbHktY2hhbGxlbm=
+dlLTA3LXRoZS1leGNlcHRpb24tZGVzay1pcy1saXZlLzMyNDY5OSIsImludGVybmFsIjoiYTJkY=
+TA1OTYwNWE2OGYwMWM3YTNiZDA5IiwibGlua19pZCI6MTQ5NDJ9/5c5e2d04fa4cc65b18a639c=
+a40efc36d3e87df42757317635c78f6d5f47747cf" style=3D"color: #191919;
+font-weight: 400;
+text-decoration: underline">Join this week's challenge</a></p>
+  </td>
+      </tr>
+    </tbody></table>
+ =20
+          </div>
+         =20
+     =20
+        <!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td style=3D"padding: 18px 0px;">
+        <![endif]-->
+       =20
+          <div style=3D"padding: 18px 0px; overflow: auto;">
+           =20
+    <!-- One layout for both types, so the text is a single slot. Image ite=
+ms stack on mobile; icon items don't. -->
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=
+=3D"0" width=3D"100%" style=3D"border-collapse:collapse;">
+      <tbody><tr>
+        <td class=3D"nb-it-media-image" width=3D"138" valign=3D"top" style=
+=3D"width: 138px;">
+         =20
+  <div style=3D"margin: 0; text-align: left;" class=3D"covbl52"><span style=
+=3D"display: inline-block; vertical-align: middle; width: 138px; max-width:=
+ 100%;">
+  <a href=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1l=
+anZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Imh0dHBzOi8vZG9jcy5=
+uOG4uaW8vbjhuLWNvbW11bml0eS1saWNlbnNlL2NvbW11bml0eS1saWNlbnNlL2xpY2Vuc2UtZm=
+FxIiwiaW50ZXJuYWwiOiJhMmRhMDU5NjA1YTY4ZjAxYzdhM2JkMDkiLCJsaW5rX2lkIjoxNDkzN=
+n0/df6cb0e6972dfc7c0d022ee46b034841139dca5a38d4ad8d92ede4024092fba3" style=
+=3D"text-decoration: none; border: 0px solid #d6d6d6; display: block; borde=
+r-radius: 12px; overflow: hidden;">
+     =20
+     =20
+       =20
+          <img class=3D"c1x30091" src=3D"https://userimg-assets.customeriom=
+ail.com/images/client-env-93474/01M5VPHSC0ARZR2P60RKTCN14R.png" alt=3D"" wi=
+dth=3D"138" style=3D"vertical-align: middle; max-width: 100%; width: 138px;=
+"/>
+       =20
+        </a></span></div>
+  </td>
+        <td class=3D"nb-it-gap-image" width=3D"16" style=3D"width:16px;font=
+-size:0;line-height:0;">=C2=A0</td>
+        <td class=3D"nb-it-body-image" valign=3D"top">
+         =20
+ =20
+  <p style=3D"color: #191919; font-size: 16px; line-height: 1.375; mso-line=
+-height-alt: 138%; font-family: Helvetica, Arial, sans-serif; font-weight: =
+700; margin: 0 0 4px;"><a class=3D"inline-link-nb-link-title-3ayv7i" href=
+=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1lanZRbkdvN=
+zBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Imh0dHBzOi8vZG9jcy5uOG4uaW8v=
+bjhuLWNvbW11bml0eS1saWNlbnNlL2NvbW11bml0eS1saWNlbnNlL2xpY2Vuc2UtZmFxIiwiaW5=
+0ZXJuYWwiOiJhMmRhMDU5NjA1YTY4ZjAxYzdhM2JkMDkiLCJsaW5rX2lkIjoxNDkzNn0/df6cb0=
+e6972dfc7c0d022ee46b034841139dca5a38d4ad8d92ede4024092fba3" style=3D"color:=
+ #191919;
+font-weight: 700;
+text-decoration: none">Community Edition license explainer</a></p>
+ =20
+          <!-- Subtext: paragraph size and weight (14/20 regular), secondar=
+y grey. Same gap below it as below the title. -->
+         =20
+ =20
+  <p style=3D"color: #191919; font-size: 14px; line-height: 1.429; mso-line=
+-height-alt: 143%; font-family: Helvetica, Arial, sans-serif; margin: 0;" c=
+lass=3D"nb-text">We often get asked =E2=80=9CDoes the Community Edition lic=
+ense allow me to do XYZ?=E2=80=9D This new clear, plain-language explainer =
+ should answer everything.</p>
+ =20
+         =20
+ =20
+  <p style=3D"font-size: 14px; line-height: 1.429; mso-line-height-alt: 143=
+%; font-family: Helvetica, Arial, sans-serif; margin: 4px 0 0;"><a class=3D=
+"inline-link-nb-link-rz6vlf" href=3D"https://email.news.n8n.io/e/c/eyJlbWFp=
+bF9pZCI6ImRnU2kyZ1VEQU1lanZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJ=
+lZiI6Imh0dHBzOi8vZG9jcy5uOG4uaW8vbjhuLWNvbW11bml0eS1saWNlbnNlL2NvbW11bml0eS=
+1saWNlbnNlL2xpY2Vuc2UtZmFxIiwiaW50ZXJuYWwiOiJhMmRhMDU5NjA1YTY4ZjAxYzdhM2JkM=
+DkiLCJsaW5rX2lkIjoxNDkzNn0/df6cb0e6972dfc7c0d022ee46b034841139dca5a38d4ad8d=
+92ede4024092fba3" style=3D"color: #191919;
+font-weight: 400;
+text-decoration: underline">Read the License FAQ</a></p>
+  </td>
+      </tr>
+    </tbody></table>
+ =20
+          </div>
+         =20
+     =20
+        <!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+ =20
+          </div>
+         =20
+     =20
+       =20
+     =20
+ =20
+ =20
+   =20
+          </div>
+          <!--[if !true]><! --></div>
+     =20
+        <!-- <![endif]--><!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+ =20
+   =20
+          </div>
+          <!--[if !true]><! --></div>
+      </div>
+        <!-- <![endif]--><!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+  </div>
+ =20
+  <div>
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td></td><td style=3D"width: 600px; background: #fafafa; padding: 8px=
+ 24px;">
+        <![endif]--><!--[if !true]><! --><div style=3D"max-width: 600px; ma=
+rgin-left: auto; margin-right: auto;">
+        <div style=3D"background: #fafafa;">
+          <!-- <![endif]--><div style=3D"padding: 8px 16px; overflow: auto;=
+" class=3D"c1cd7btz">
+           =20
+     =20
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td style=3D"background: #f1f1f1; padding: 24px 24px 12px;">
+        <![endif]--><!--[if !true]><! -->
+        <div style=3D"background: #f1f1f1; border-radius: 24px;">
+          <!-- <![endif]--><div style=3D"padding: 24px 16px 12px; overflow:=
+ auto;" class=3D"c19rjfrm">
+           =20
+     =20
+ =20
+  <h2 style=3D"color: #191919; font-size: 24px; line-height: 1.167; mso-lin=
+e-height-alt: 117%; font-family: Helvetica, Arial, sans-serif; font-weight:=
+ 400; margin: 0 0 8px;">Featured template</h2>
+ =20
+  <!-- Figma: no wrapper spacing. Each item carries 8px padding top/bottom =
++ the 12px slot gap, so 20px above/below the block and 28px between items. =
+-->
+ =20
+ =20
+   =20
+     =20
+       =20
+       =20
+          <div style=3D"overflow: auto;">
+           =20
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td style=3D"padding: 18px 0px;">
+        <![endif]-->
+       =20
+          <div style=3D"padding: 18px 0px; overflow: auto;">
+           =20
+    <!-- One layout for both types, so the text is a single slot. Image ite=
+ms stack on mobile; icon items don't. -->
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=
+=3D"0" width=3D"100%" style=3D"border-collapse:collapse;">
+      <tbody><tr>
+        <td class=3D"nb-it-media-image" width=3D"138" valign=3D"top" style=
+=3D"width: 138px;">
+         =20
+  <div style=3D"margin: 0; text-align: left;" class=3D"covbl52"><span style=
+=3D"display: inline-block; vertical-align: middle; width: 138px; max-width:=
+ 100%;">
+  <a href=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1l=
+anZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Imh0dHBzOi8vbjhuLml=
+vL3dvcmtmbG93cy8xMTg3OS1nZW5lcmF0ZS1jb21wcmVoZW5zaXZlLWNsaWVudC1icmllZi1yZX=
+BvcnRzLXdpdGgtbGxhbWEtMy1haS1hbmQtZ29vZ2xlLXdvcmtzcGFjZS8iLCJpbnRlcm5hbCI6I=
+mEyZGEwNTk2MDVhNjhmMDFjN2EzYmQwOSIsImxpbmtfaWQiOjE0OTM0fQ/53f7579a8e1a995fe=
+ed5b8f19c925f2302ff48fd608ef79fc4795c79c75fac3d" style=3D"text-decoration: =
+none; border: 0px solid #d6d6d6; display: block; border-radius: 12px; overf=
+low: hidden;">
+     =20
+     =20
+       =20
+          <img class=3D"c1x30091" src=3D"https://userimg-assets.customeriom=
+ail.com/images/client-env-93474/01M5VPP413X9JMPNY66M3XPB88.jpg" alt=3D"" wi=
+dth=3D"138" style=3D"vertical-align: middle; max-width: 100%; width: 138px;=
+"/>
+       =20
+        </a></span></div>
+  </td>
+        <td class=3D"nb-it-gap-image" width=3D"16" style=3D"width:16px;font=
+-size:0;line-height:0;">=C2=A0</td>
+        <td class=3D"nb-it-body-image" valign=3D"top">
+         =20
+ =20
+  <p style=3D"color: #191919; font-size: 16px; line-height: 1.375; mso-line=
+-height-alt: 138%; font-family: Helvetica, Arial, sans-serif; font-weight: =
+700; margin: 0 0 4px;"><a class=3D"inline-link-nb-link-title-3ayv7i" href=
+=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1lanZRbkdvN=
+zBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Imh0dHBzOi8vbjhuLmlvL3dvcmtm=
+bG93cy8xMTg3OS1nZW5lcmF0ZS1jb21wcmVoZW5zaXZlLWNsaWVudC1icmllZi1yZXBvcnRzLXd=
+pdGgtbGxhbWEtMy1haS1hbmQtZ29vZ2xlLXdvcmtzcGFjZS8iLCJpbnRlcm5hbCI6ImEyZGEwNT=
+k2MDVhNjhmMDFjN2EzYmQwOSIsImxpbmtfaWQiOjE0OTM0fQ/53f7579a8e1a995feed5b8f19c=
+925f2302ff48fd608ef79fc4795c79c75fac3d" style=3D"color: #191919;
+font-weight: 700;
+text-decoration: none">Generate client reports with Llama &amp; Google Work=
+space </a></p>
+ =20
+          <!-- Subtext: paragraph size and weight (14/20 regular), secondar=
+y grey. Same gap below it as below the title. -->
+         =20
+ =20
+  <p style=3D"color: #191919; font-size: 14px; line-height: 1.429; mso-line=
+-height-alt: 143%; font-family: Helvetica, Arial, sans-serif; margin: 0;" c=
+lass=3D"nb-text">Uploading a file to Drive triggers this workflow by <a cla=
+ss=3D"inline-link" href=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI6Im=
+RnU2kyZ1VEQU1lanZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Imh0d=
+HBzOi8vbjhuLmlvL2NyZWF0b3JzL2RpZ2ltZXRhbGFiLyIsImludGVybmFsIjoiYTJkYTA1OTYw=
+NWE2OGYwMWM3YTNiZDA5IiwibGlua19pZCI6MTQ5MzJ9/54cc96f7a71dd6d7bcaa5253fd7300=
+4808c5d60cbce9a093e54f4b3ccb43424c" style=3D"color: #191919;
+font-weight: 400;
+text-decoration: underline">DigiMetaLab</a>. It researches the industry, se=
+nds your team a report, and emails your account manager the highlights.</p>
+ =20
+         =20
+ =20
+  <p style=3D"font-size: 14px; line-height: 1.429; mso-line-height-alt: 143=
+%; font-family: Helvetica, Arial, sans-serif; margin: 4px 0 0;"><a class=3D=
+"inline-link-nb-link-rz6vlf" href=3D"https://email.news.n8n.io/e/c/eyJlbWFp=
+bF9pZCI6ImRnU2kyZ1VEQU1lanZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJ=
+lZiI6Imh0dHBzOi8vbjhuLmlvL3dvcmtmbG93cy8xMTg3OS1nZW5lcmF0ZS1jb21wcmVoZW5zaX=
+ZlLWNsaWVudC1icmllZi1yZXBvcnRzLXdpdGgtbGxhbWEtMy1haS1hbmQtZ29vZ2xlLXdvcmtzc=
+GFjZS8iLCJpbnRlcm5hbCI6ImEyZGEwNTk2MDVhNjhmMDFjN2EzYmQwOSIsImxpbmtfaWQiOjE0=
+OTM0fQ/53f7579a8e1a995feed5b8f19c925f2302ff48fd608ef79fc4795c79c75fac3d" st=
+yle=3D"color: #191919;
+font-weight: 400;
+text-decoration: underline">Read more</a></p>
+  </td>
+      </tr>
+    </tbody></table>
+ =20
+          </div>
+         =20
+     =20
+        <!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+ =20
+          </div>
+         =20
+     =20
+       =20
+     =20
+ =20
+ =20
+   =20
+          </div>
+          <!--[if !true]><! --></div>
+     =20
+        <!-- <![endif]--><!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+ =20
+   =20
+          </div>
+          <!--[if !true]><! --></div>
+      </div>
+        <!-- <![endif]--><!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+  </div>
+ =20
+  <div>
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td></td><td style=3D"width: 600px; background: #fafafa; padding: 8px=
+ 24px;">
+        <![endif]--><!--[if !true]><! --><div style=3D"max-width: 600px; ma=
+rgin-left: auto; margin-right: auto;">
+        <div style=3D"background: #fafafa;">
+          <!-- <![endif]--><div style=3D"padding: 8px 16px; overflow: auto;=
+" class=3D"c1cd7btz">
+           =20
+     =20
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td style=3D"background: #f1f1f1; padding: 24px 24px 12px;">
+        <![endif]--><!--[if !true]><! -->
+        <div style=3D"background: #f1f1f1; border-radius: 24px;">
+          <!-- <![endif]--><div style=3D"padding: 24px 16px 12px; overflow:=
+ auto;" class=3D"c19rjfrm">
+           =20
+     =20
+ =20
+  <h2 style=3D"color: #191919; font-size: 24px; line-height: 1.167; mso-lin=
+e-height-alt: 117%; font-family: Helvetica, Arial, sans-serif; font-weight:=
+ 400; margin: 0 0 8px;">Community events</h2>
+ =20
+  <!-- Figma: no wrapper spacing. Each item carries 8px padding top/bottom =
++ the 12px slot gap, so 20px above/below the block and 28px between items. =
+-->
+ =20
+ =20
+   =20
+     =20
+       =20
+       =20
+          <div style=3D"overflow: auto;">
+           =20
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td style=3D"padding: 18px 0px;">
+        <![endif]-->
+       =20
+          <div style=3D"padding: 18px 0px; overflow: auto;">
+           =20
+    <!-- One layout for both types, so the text is a single slot. Image ite=
+ms stack on mobile; icon items don't. -->
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=
+=3D"0" width=3D"100%" style=3D"border-collapse:collapse;">
+      <tbody><tr>
+        <td class=3D"nb-it-media-image" width=3D"138" valign=3D"top" style=
+=3D"width: 138px;">
+         =20
+  <div style=3D"margin: 0; text-align: left;" class=3D"covbl52"><span style=
+=3D"display: inline-block; vertical-align: middle; width: 138px; max-width:=
+ 100%;">
+  <a href=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1l=
+anZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Imh0dHBzOi8vbHVtYS5=
+jb20veHpjNXgyd2YiLCJpbnRlcm5hbCI6ImEyZGEwNTk2MDVhNjhmMDFjN2EzYmQwOSIsImxpbm=
+tfaWQiOjE0OTMzfQ/300b0763d23b7109708955f0d3b2bf907991e9ee554f677d31608c59fb=
+0cfba5" style=3D"text-decoration: none; border: 0px solid #d6d6d6; display:=
+ block; border-radius: 12px; overflow: hidden;">
+     =20
+     =20
+       =20
+          <img class=3D"c1x30091" src=3D"https://userimg-assets.customeriom=
+ail.com/images/client-env-93474/01M5VPF1XQTGT8X4KM4C4BZQDJ.jpg" alt=3D"" wi=
+dth=3D"138" style=3D"vertical-align: middle; max-width: 100%; width: 138px;=
+"/>
+       =20
+        </a></span></div>
+  </td>
+        <td class=3D"nb-it-gap-image" width=3D"16" style=3D"width:16px;font=
+-size:0;line-height:0;">=C2=A0</td>
+        <td class=3D"nb-it-body-image" valign=3D"top">
+         =20
+ =20
+  <p style=3D"color: #191919; font-size: 16px; line-height: 1.375; mso-line=
+-height-alt: 138%; font-family: Helvetica, Arial, sans-serif; font-weight: =
+700; margin: 0 0 4px;"><a class=3D"inline-link-nb-link-title-3ayv7i" href=
+=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1lanZRbkdvN=
+zBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Imh0dHBzOi8vbHVtYS5jb20veHpj=
+NXgyd2YiLCJpbnRlcm5hbCI6ImEyZGEwNTk2MDVhNjhmMDFjN2EzYmQwOSIsImxpbmtfaWQiOjE=
+0OTMzfQ/300b0763d23b7109708955f0d3b2bf907991e9ee554f677d31608c59fb0cfba5" s=
+tyle=3D"color: #191919;
+font-weight: 700;
+text-decoration: none">n8n=E2=80=99s Autom8 Boston</a></p>
+ =20
+          <!-- Subtext: paragraph size and weight (14/20 regular), secondar=
+y grey. Same gap below it as below the title. -->
+         =20
+ =20
+  <p style=3D"color: #616161; font-size: 14px; line-height: 1.429; mso-line=
+-height-alt: 143%; font-family: Helvetica, Arial, sans-serif; margin: 0 0 4=
+px;">Thu 29 Oct, 5.30-7.30pm local time</p>
+ =20
+ =20
+  <p style=3D"color: #191919; font-size: 14px; line-height: 1.429; mso-line=
+-height-alt: 143%; font-family: Helvetica, Arial, sans-serif; margin: 0;" c=
+lass=3D"nb-text">The Boston n8n team is  excited to meet the local communit=
+y. Live demos, networking,  snacks and drinks: we'll welcome you in style.<=
+/p>
+ =20
+         =20
+ =20
+  <p style=3D"font-size: 14px; line-height: 1.429; mso-line-height-alt: 143=
+%; font-family: Helvetica, Arial, sans-serif; margin: 4px 0 0;"><a class=3D=
+"inline-link-nb-link-rz6vlf" href=3D"https://email.news.n8n.io/e/c/eyJlbWFp=
+bF9pZCI6ImRnU2kyZ1VEQU1lanZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJ=
+lZiI6Imh0dHBzOi8vbHVtYS5jb20veHpjNXgyd2YiLCJpbnRlcm5hbCI6ImEyZGEwNTk2MDVhNj=
+hmMDFjN2EzYmQwOSIsImxpbmtfaWQiOjE0OTMzfQ/300b0763d23b7109708955f0d3b2bf9079=
+91e9ee554f677d31608c59fb0cfba5" style=3D"color: #191919;
+font-weight: 400;
+text-decoration: underline">Sign up now</a></p>
+  </td>
+      </tr>
+    </tbody></table>
+ =20
+          </div>
+         =20
+     =20
+        <!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td style=3D"padding: 18px 0px;">
+        <![endif]-->
+       =20
+          <div style=3D"padding: 18px 0px; overflow: auto;">
+           =20
+    <!-- One layout for both types, so the text is a single slot. Image ite=
+ms stack on mobile; icon items don't. -->
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=
+=3D"0" width=3D"100%" style=3D"border-collapse:collapse;">
+      <tbody><tr>
+        <td class=3D"nb-it-media-image" width=3D"138" valign=3D"top" style=
+=3D"width: 138px;">
+         =20
+  <div style=3D"margin: 0; text-align: left;" class=3D"covbl52"><span style=
+=3D"display: inline-block; vertical-align: middle; width: 138px; max-width:=
+ 100%;">
+  <a href=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1l=
+anZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Imh0dHBzOi8vbHVtYS5=
+jb20vbjhuLXozMzciLCJpbnRlcm5hbCI6ImEyZGEwNTk2MDVhNjhmMDFjN2EzYmQwOSIsImxpbm=
+tfaWQiOjE0OTM1fQ/c04c772c3bbb007f2de7ffb0a2dab93a8a60a022f03df1545a6d8f5cd9=
+d4be77" style=3D"text-decoration: none; border: 0px solid #d6d6d6; display:=
+ block; border-radius: 12px; overflow: hidden;">
+     =20
+     =20
+       =20
+          <img class=3D"c1x30091" src=3D"https://userimg-assets.customeriom=
+ail.com/images/client-env-93474/01M5VPEVXPRCMD5QY9FYM0NBY9.jpg" alt=3D"" wi=
+dth=3D"138" style=3D"vertical-align: middle; max-width: 100%; width: 138px;=
+"/>
+       =20
+        </a></span></div>
+  </td>
+        <td class=3D"nb-it-gap-image" width=3D"16" style=3D"width:16px;font=
+-size:0;line-height:0;">=C2=A0</td>
+        <td class=3D"nb-it-body-image" valign=3D"top">
+         =20
+ =20
+  <p style=3D"color: #191919; font-size: 16px; line-height: 1.375; mso-line=
+-height-alt: 138%; font-family: Helvetica, Arial, sans-serif; font-weight: =
+700; margin: 0 0 4px;"><a class=3D"inline-link-nb-link-title-3ayv7i" href=
+=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1lanZRbkdvN=
+zBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Imh0dHBzOi8vbHVtYS5jb20vbjhu=
+LXozMzciLCJpbnRlcm5hbCI6ImEyZGEwNTk2MDVhNjhmMDFjN2EzYmQwOSIsImxpbmtfaWQiOjE=
+0OTM1fQ/c04c772c3bbb007f2de7ffb0a2dab93a8a60a022f03df1545a6d8f5cd9d4be77" s=
+tyle=3D"color: #191919;
+font-weight: 700;
+text-decoration: none">London Show &amp; Tell</a></p>
+ =20
+          <!-- Subtext: paragraph size and weight (14/20 regular), secondar=
+y grey. Same gap below it as below the title. -->
+         =20
+ =20
+  <p style=3D"color: #616161; font-size: 14px; line-height: 1.429; mso-line=
+-height-alt: 143%; font-family: Helvetica, Arial, sans-serif; margin: 0 0 4=
+px;">Thu 5 Nov, 6-9.30pm local time</p>
+ =20
+ =20
+  <p style=3D"color: #191919; font-size: 14px; line-height: 1.429; mso-line=
+-height-alt: 143%; font-family: Helvetica, Arial, sans-serif; margin: 0;" c=
+lass=3D"nb-text">Let=E2=80=99s automate the thing you keep putting off. Bri=
+ng your half-built workflows: we'll work together to get them to a working =
+state, and we'll share real-world use cases.</p>
+ =20
+         =20
+ =20
+  <p style=3D"font-size: 14px; line-height: 1.429; mso-line-height-alt: 143=
+%; font-family: Helvetica, Arial, sans-serif; margin: 4px 0 0;"><a class=3D=
+"inline-link-nb-link-rz6vlf" href=3D"https://email.news.n8n.io/e/c/eyJlbWFp=
+bF9pZCI6ImRnU2kyZ1VEQU1lanZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJ=
+lZiI6Imh0dHBzOi8vbHVtYS5jb20vbjhuLXozMzciLCJpbnRlcm5hbCI6ImEyZGEwNTk2MDVhNj=
+hmMDFjN2EzYmQwOSIsImxpbmtfaWQiOjE0OTM1fQ/c04c772c3bbb007f2de7ffb0a2dab93a8a=
+60a022f03df1545a6d8f5cd9d4be77" style=3D"color: #191919;
+font-weight: 400;
+text-decoration: underline">Register</a></p>
+  </td>
+      </tr>
+    </tbody></table>
+ =20
+          </div>
+         =20
+     =20
+        <!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td style=3D"padding: 18px 0px;">
+        <![endif]-->
+       =20
+          <div style=3D"padding: 18px 0px; overflow: auto;">
+           =20
+    <!-- One layout for both types, so the text is a single slot. Image ite=
+ms stack on mobile; icon items don't. -->
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=
+=3D"0" width=3D"100%" style=3D"border-collapse:collapse;">
+      <tbody><tr>
+        <td class=3D"nb-it-media-image" width=3D"138" valign=3D"top" style=
+=3D"width: 138px;">
+         =20
+  <div style=3D"margin: 0; text-align: left;" class=3D"covbl52"><span style=
+=3D"display: inline-block; vertical-align: middle; width: 138px; max-width:=
+ 100%;">
+  <a href=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1l=
+anZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Imh0dHBzOi8vbHVtYS5=
+jb20vbjhuLXB4OTEiLCJpbnRlcm5hbCI6ImEyZGEwNTk2MDVhNjhmMDFjN2EzYmQwOSIsImxpbm=
+tfaWQiOjE0OTQxfQ/703100211af06acbe23848a041f1d9fdb40ebee473a383bd3357f34712=
+54bc68" style=3D"text-decoration: none; border: 0px solid #d6d6d6; display:=
+ block; border-radius: 12px; overflow: hidden;">
+     =20
+     =20
+       =20
+          <img class=3D"c1x30091" src=3D"https://userimg-assets.customeriom=
+ail.com/images/client-env-93474/01M5VPEY9Z1QJCF1WTYSG2J50Z.jpg" alt=3D"" wi=
+dth=3D"138" style=3D"vertical-align: middle; max-width: 100%; width: 138px;=
+"/>
+       =20
+        </a></span></div>
+  </td>
+        <td class=3D"nb-it-gap-image" width=3D"16" style=3D"width:16px;font=
+-size:0;line-height:0;">=C2=A0</td>
+        <td class=3D"nb-it-body-image" valign=3D"top">
+         =20
+ =20
+  <p style=3D"color: #191919; font-size: 16px; line-height: 1.375; mso-line=
+-height-alt: 138%; font-family: Helvetica, Arial, sans-serif; font-weight: =
+700; margin: 0 0 4px;"><a class=3D"inline-link-nb-link-title-3ayv7i" href=
+=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1lanZRbkdvN=
+zBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Imh0dHBzOi8vbHVtYS5jb20vbjhu=
+LXB4OTEiLCJpbnRlcm5hbCI6ImEyZGEwNTk2MDVhNjhmMDFjN2EzYmQwOSIsImxpbmtfaWQiOjE=
+0OTQxfQ/703100211af06acbe23848a041f1d9fdb40ebee473a383bd3357f3471254bc68" s=
+tyle=3D"color: #191919;
+font-weight: 700;
+text-decoration: none">Barcelona Meetup</a></p>
+ =20
+          <!-- Subtext: paragraph size and weight (14/20 regular), secondar=
+y grey. Same gap below it as below the title. -->
+         =20
+ =20
+  <p style=3D"color: #616161; font-size: 14px; line-height: 1.429; mso-line=
+-height-alt: 143%; font-family: Helvetica, Arial, sans-serif; margin: 0 0 4=
+px;">Wed 4 Nov, 6-7.30pm local time</p>
+ =20
+ =20
+  <p style=3D"color: #191919; font-size: 14px; line-height: 1.429; mso-line=
+-height-alt: 143%; font-family: Helvetica, Arial, sans-serif; margin: 0;" c=
+lass=3D"nb-text">Discover how to implement n8n in different industries and =
+business models, from architecture to deploying in demanding client environ=
+ments.</p>
+ =20
+         =20
+ =20
+  <p style=3D"font-size: 14px; line-height: 1.429; mso-line-height-alt: 143=
+%; font-family: Helvetica, Arial, sans-serif; margin: 4px 0 0;"><a class=3D=
+"inline-link-nb-link-rz6vlf" href=3D"https://email.news.n8n.io/e/c/eyJlbWFp=
+bF9pZCI6ImRnU2kyZ1VEQU1lanZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJ=
+lZiI6Imh0dHBzOi8vbHVtYS5jb20vbjhuLXB4OTEiLCJpbnRlcm5hbCI6ImEyZGEwNTk2MDVhNj=
+hmMDFjN2EzYmQwOSIsImxpbmtfaWQiOjE0OTQxfQ/703100211af06acbe23848a041f1d9fdb4=
+0ebee473a383bd3357f3471254bc68" style=3D"color: #191919;
+font-weight: 400;
+text-decoration: underline">Don't miss out</a></p>
+  </td>
+      </tr>
+    </tbody></table>
+ =20
+          </div>
+         =20
+     =20
+        <!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+ =20
+          </div>
+         =20
+     =20
+       =20
+     =20
+ =20
+ =20
+   =20
+          </div>
+          <!--[if !true]><! --></div>
+     =20
+        <!-- <![endif]--><!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+ =20
+   =20
+          </div>
+          <!--[if !true]><! --></div>
+      </div>
+        <!-- <![endif]--><!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+  </div>
+ =20
+  <div>
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td></td><td style=3D"width: 600px; background: #fafafa; padding: 8px=
+ 24px;">
+        <![endif]--><!--[if !true]><! --><div style=3D"max-width: 600px; ma=
+rgin-left: auto; margin-right: auto;">
+        <div style=3D"background: #fafafa;">
+          <!-- <![endif]--><div style=3D"padding: 8px 16px; overflow: auto;=
+" class=3D"c1cd7btz">
+           =20
+     =20
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td style=3D"background: #f1f1f1; padding: 24px 24px 12px;">
+        <![endif]--><!--[if !true]><! -->
+        <div style=3D"background: #f1f1f1; border-radius: 24px;">
+          <!-- <![endif]--><div style=3D"padding: 24px 16px 12px; overflow:=
+ auto;" class=3D"c19rjfrm">
+           =20
+     =20
+  <!-- Rows carry their own spacing (16px above the text, 12px between rows=
+), so the wrapper adds none. -->
+ =20
+ =20
+   =20
+     =20
+       =20
+       =20
+          <div style=3D"overflow: auto;">
+           =20
+   =20
+  <!-- Figma Block / Clickable List (Intent To Purchase page, Example 3, no=
+de 4514:743): 1px top rule (#d9d9d9 in Figma; nb-gray-30 #d6d6d6 is the
+       closest token), 16px above the text and 4px below, bold 16/22 title,=
+ optional 16/24 text, 24px arrow on the right, vertically centred.
+       Rows are 12px apart (the slot gap). Title, text and arrow all link t=
+o the same URL so the whole row is clickable. -->
+ =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%; margin-top: 0; margin-bottom: 12px;"
+  >
+    <tr>
+      <td style=3D"width: 0;"></td><td >
+        <![endif]--><!--[if !true]><! --><div style=3D"margin: 0 0 12px;">
+       =20
+          <!-- <![endif]--><div style=3D"overflow: auto;">
+           =20
+    <!-- x-box ignores top-only borders, so the rule and padding sit on the=
+ table cells. -->
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=
+=3D"0" width=3D"100%" style=3D"border-collapse:collapse;">
+      <tbody><tr>
+        <td valign=3D"middle" style=3D"border-top: 1px solid #d6d6d6; paddi=
+ng-top: 16px; padding-bottom: 4px;">
+         =20
+ =20
+  <p style=3D"color: #191919; font-size: 16px; line-height: 1.375; mso-line=
+-height-alt: 138%; font-family: Helvetica, Arial, sans-serif; font-weight: =
+700; margin: 0;"><a class=3D"inline-link" href=3D"https://email.news.n8n.io=
+/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1lanZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3Qz=
+Y2UT09IiwiaHJlZiI6Imh0dHBzOi8vam9icy5hc2hieWhxLmNvbS9uOG4vOThkYzhjODYtYjEzN=
+S00ODAzLTgwNDQtMWQ2ZjZhNjMxYWE4IiwiaW50ZXJuYWwiOiJhMmRhMDU5NjA1YTY4ZjAxYzdh=
+M2JkMDkiLCJsaW5rX2lkIjoxNDkzOX0/4f9dab13e29ee4f2be06fef8c505cb303cdda1f5e0a=
+efdb51d9e71b1477fb75a" style=3D"color: #191919; text-decoration: none; font=
+-weight: 700;">Forward Deployed Engineer</a></p>
+ =20
+         =20
+ =20
+  <p style=3D"color: #191919; font-size: 16px; line-height: 1.5; mso-line-h=
+eight-alt: 150%; font-family: Helvetica, Arial, sans-serif; margin: 0;"><a =
+class=3D"inline-link" href=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI=
+6ImRnU2kyZ1VEQU1lanZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Im=
+h0dHBzOi8vam9icy5hc2hieWhxLmNvbS9uOG4vOThkYzhjODYtYjEzNS00ODAzLTgwNDQtMWQ2Z=
+jZhNjMxYWE4IiwiaW50ZXJuYWwiOiJhMmRhMDU5NjA1YTY4ZjAxYzdhM2JkMDkiLCJsaW5rX2lk=
+IjoxNDkzOX0/4f9dab13e29ee4f2be06fef8c505cb303cdda1f5e0aefdb51d9e71b1477fb75=
+a" style=3D"color: #191919; text-decoration: none; font-weight: 400;">US Ea=
+st Coast</a></p>
+  </td>
+        <td width=3D"16" style=3D"width: 16px; font-size: 0; line-height: 0=
+; border-top: 1px solid #d6d6d6;">=C2=A0</td>
+        <td width=3D"24" valign=3D"middle" align=3D"right" style=3D"width: =
+24px; border-top: 1px solid #d6d6d6; padding-top: 16px; padding-bottom: 4px=
+;">
+         =20
+ =20
+  <p style=3D"color: #191919; font-size: 18px; line-height: 1.333; mso-line=
+-height-alt: 133%; font-family: Helvetica, Arial, sans-serif; text-align: r=
+ight; margin: 0;"><a class=3D"inline-link" href=3D"https://email.news.n8n.i=
+o/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1lanZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3Q=
+zY2UT09IiwiaHJlZiI6Imh0dHBzOi8vam9icy5hc2hieWhxLmNvbS9uOG4vOThkYzhjODYtYjEz=
+NS00ODAzLTgwNDQtMWQ2ZjZhNjMxYWE4IiwiaW50ZXJuYWwiOiJhMmRhMDU5NjA1YTY4ZjAxYzd=
+hM2JkMDkiLCJsaW5rX2lkIjoxNDkzOX0/4f9dab13e29ee4f2be06fef8c505cb303cdda1f5e0=
+aefdb51d9e71b1477fb75a" style=3D"color: #191919; text-decoration: none; fon=
+t-weight: 400;">=E2=86=92</a></p>
+  </td>
+      </tr>
+    </tbody></table>
+ =20
+          </div>
+          <!--[if !true]><! -->
+      </div>
+        <!-- <![endif]--><!--[if true]></td>
+      <td style=3D"width: 0;"></td><td></td></tr>
+  </table>
+  <![endif]-->
+  <!-- Figma Block / Clickable List (Intent To Purchase page, Example 3, no=
+de 4514:743): 1px top rule (#d9d9d9 in Figma; nb-gray-30 #d6d6d6 is the
+       closest token), 16px above the text and 4px below, bold 16/22 title,=
+ optional 16/24 text, 24px arrow on the right, vertically centred.
+       Rows are 12px apart (the slot gap). Title, text and arrow all link t=
+o the same URL so the whole row is clickable. -->
+ =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%; margin-top: 0; margin-bottom: 12px;"
+  >
+    <tr>
+      <td style=3D"width: 0;"></td><td >
+        <![endif]--><!--[if !true]><! --><div style=3D"margin: 0 0 12px;">
+       =20
+          <!-- <![endif]--><div style=3D"overflow: auto;">
+           =20
+    <!-- x-box ignores top-only borders, so the rule and padding sit on the=
+ table cells. -->
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=
+=3D"0" width=3D"100%" style=3D"border-collapse:collapse;">
+      <tbody><tr>
+        <td valign=3D"middle" style=3D"border-top: 1px solid #d6d6d6; paddi=
+ng-top: 16px; padding-bottom: 4px;">
+         =20
+ =20
+  <p style=3D"color: #191919; font-size: 16px; line-height: 1.375; mso-line=
+-height-alt: 138%; font-family: Helvetica, Arial, sans-serif; font-weight: =
+700; margin: 0;"><a class=3D"inline-link" href=3D"https://email.news.n8n.io=
+/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1lanZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3Qz=
+Y2UT09IiwiaHJlZiI6Imh0dHBzOi8vam9icy5hc2hieWhxLmNvbS9uOG4vMGIyMWZkYjMtMDA2Z=
+i00Y2QzLTk4YjEtNjhjMzNmNTI4NmZhIiwiaW50ZXJuYWwiOiJhMmRhMDU5NjA1YTY4ZjAxYzdh=
+M2JkMDkiLCJsaW5rX2lkIjoxNDk0MH0/795859b539c9fff5a4b769124609106079e22c346a0=
+e26f6e21a50c3b77b1054" style=3D"color: #191919; text-decoration: none; font=
+-weight: 700;">Senior Customer Success Manager (German Speaking)</a></p>
+ =20
+         =20
+ =20
+  <p style=3D"color: #191919; font-size: 16px; line-height: 1.5; mso-line-h=
+eight-alt: 150%; font-family: Helvetica, Arial, sans-serif; margin: 0;"><a =
+class=3D"inline-link" href=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI=
+6ImRnU2kyZ1VEQU1lanZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Im=
+h0dHBzOi8vam9icy5hc2hieWhxLmNvbS9uOG4vMGIyMWZkYjMtMDA2Zi00Y2QzLTk4YjEtNjhjM=
+zNmNTI4NmZhIiwiaW50ZXJuYWwiOiJhMmRhMDU5NjA1YTY4ZjAxYzdhM2JkMDkiLCJsaW5rX2lk=
+IjoxNDk0MH0/795859b539c9fff5a4b769124609106079e22c346a0e26f6e21a50c3b77b105=
+4" style=3D"color: #191919; text-decoration: none; font-weight: 400;">Europ=
+e</a></p>
+  </td>
+        <td width=3D"16" style=3D"width: 16px; font-size: 0; line-height: 0=
+; border-top: 1px solid #d6d6d6;">=C2=A0</td>
+        <td width=3D"24" valign=3D"middle" align=3D"right" style=3D"width: =
+24px; border-top: 1px solid #d6d6d6; padding-top: 16px; padding-bottom: 4px=
+;">
+         =20
+ =20
+  <p style=3D"color: #191919; font-size: 18px; line-height: 1.333; mso-line=
+-height-alt: 133%; font-family: Helvetica, Arial, sans-serif; text-align: r=
+ight; margin: 0;"><a class=3D"inline-link" href=3D"https://email.news.n8n.i=
+o/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1lanZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3Q=
+zY2UT09IiwiaHJlZiI6Imh0dHBzOi8vam9icy5hc2hieWhxLmNvbS9uOG4vMGIyMWZkYjMtMDA2=
+Zi00Y2QzLTk4YjEtNjhjMzNmNTI4NmZhIiwiaW50ZXJuYWwiOiJhMmRhMDU5NjA1YTY4ZjAxYzd=
+hM2JkMDkiLCJsaW5rX2lkIjoxNDk0MH0/795859b539c9fff5a4b769124609106079e22c346a=
+0e26f6e21a50c3b77b1054" style=3D"color: #191919; text-decoration: none; fon=
+t-weight: 400;">=E2=86=92</a></p>
+  </td>
+      </tr>
+    </tbody></table>
+ =20
+          </div>
+          <!--[if !true]><! -->
+      </div>
+        <!-- <![endif]--><!--[if true]></td>
+      <td style=3D"width: 0;"></td><td></td></tr>
+  </table>
+  <![endif]-->
+  <!-- Figma Block / Clickable List (Intent To Purchase page, Example 3, no=
+de 4514:743): 1px top rule (#d9d9d9 in Figma; nb-gray-30 #d6d6d6 is the
+       closest token), 16px above the text and 4px below, bold 16/22 title,=
+ optional 16/24 text, 24px arrow on the right, vertically centred.
+       Rows are 12px apart (the slot gap). Title, text and arrow all link t=
+o the same URL so the whole row is clickable. -->
+ =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%; margin-top: 0; margin-bottom: 12px;"
+  >
+    <tr>
+      <td style=3D"width: 0;"></td><td >
+        <![endif]--><!--[if !true]><! --><div style=3D"margin: 0 0 12px;">
+       =20
+          <!-- <![endif]--><div style=3D"overflow: auto;">
+           =20
+    <!-- x-box ignores top-only borders, so the rule and padding sit on the=
+ table cells. -->
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=
+=3D"0" width=3D"100%" style=3D"border-collapse:collapse;">
+      <tbody><tr>
+        <td valign=3D"middle" style=3D"border-top: 1px solid #d6d6d6; paddi=
+ng-top: 16px; padding-bottom: 4px;">
+         =20
+ =20
+  <p style=3D"color: #191919; font-size: 16px; line-height: 1.375; mso-line=
+-height-alt: 138%; font-family: Helvetica, Arial, sans-serif; font-weight: =
+700; margin: 0;"><a class=3D"inline-link" href=3D"https://email.news.n8n.io=
+/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1lanZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3Qz=
+Y2UT09IiwiaHJlZiI6Imh0dHBzOi8vam9icy5hc2hieWhxLmNvbS9uOG4vMWFmN2ExOTMtMzM0Z=
+C00ZDVjLWI0NWQtMjUwMTIyZDljM2YxP2VtYmVkPWpzXHUwMDI2Y3VzdG9tQ3NzVXJsPWh0dHBz=
+JTNBJTJGJTJGbjhuLmlvJTJGYXNzZXRzJTJGY3NzJTJGYXNoYnlocS1wcmV2aWV3LmNzcyIsIml=
+udGVybmFsIjoiYTJkYTA1OTYwNWE2OGYwMWM3YTNiZDA5IiwibGlua19pZCI6MTQ5Mzh9/8c304=
+baaf93ff188af0cd0d816335aeb5ca690e222490736b9def72fdb723968" style=3D"color=
+: #191919; text-decoration: none; font-weight: 700;">Agentic Engineering Pl=
+atform Engineer (DevXP)</a></p>
+ =20
+         =20
+ =20
+  <p style=3D"color: #191919; font-size: 16px; line-height: 1.5; mso-line-h=
+eight-alt: 150%; font-family: Helvetica, Arial, sans-serif; margin: 0;"><a =
+class=3D"inline-link" href=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI=
+6ImRnU2kyZ1VEQU1lanZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Im=
+h0dHBzOi8vam9icy5hc2hieWhxLmNvbS9uOG4vMWFmN2ExOTMtMzM0ZC00ZDVjLWI0NWQtMjUwM=
+TIyZDljM2YxP2VtYmVkPWpzXHUwMDI2Y3VzdG9tQ3NzVXJsPWh0dHBzJTNBJTJGJTJGbjhuLmlv=
+JTJGYXNzZXRzJTJGY3NzJTJGYXNoYnlocS1wcmV2aWV3LmNzcyIsImludGVybmFsIjoiYTJkYTA=
+1OTYwNWE2OGYwMWM3YTNiZDA5IiwibGlua19pZCI6MTQ5Mzh9/8c304baaf93ff188af0cd0d81=
+6335aeb5ca690e222490736b9def72fdb723968" style=3D"color: #191919; text-deco=
+ration: none; font-weight: 400;">Europe</a></p>
+  </td>
+        <td width=3D"16" style=3D"width: 16px; font-size: 0; line-height: 0=
+; border-top: 1px solid #d6d6d6;">=C2=A0</td>
+        <td width=3D"24" valign=3D"middle" align=3D"right" style=3D"width: =
+24px; border-top: 1px solid #d6d6d6; padding-top: 16px; padding-bottom: 4px=
+;">
+         =20
+ =20
+  <p style=3D"color: #191919; font-size: 18px; line-height: 1.333; mso-line=
+-height-alt: 133%; font-family: Helvetica, Arial, sans-serif; text-align: r=
+ight; margin: 0;"><a class=3D"inline-link" href=3D"https://email.news.n8n.i=
+o/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1lanZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3Q=
+zY2UT09IiwiaHJlZiI6Imh0dHBzOi8vam9icy5hc2hieWhxLmNvbS9uOG4vMWFmN2ExOTMtMzM0=
+ZC00ZDVjLWI0NWQtMjUwMTIyZDljM2YxP2VtYmVkPWpzXHUwMDI2Y3VzdG9tQ3NzVXJsPWh0dHB=
+zJTNBJTJGJTJGbjhuLmlvJTJGYXNzZXRzJTJGY3NzJTJGYXNoYnlocS1wcmV2aWV3LmNzcyIsIm=
+ludGVybmFsIjoiYTJkYTA1OTYwNWE2OGYwMWM3YTNiZDA5IiwibGlua19pZCI6MTQ5Mzh9/8c30=
+4baaf93ff188af0cd0d816335aeb5ca690e222490736b9def72fdb723968" style=3D"colo=
+r: #191919; text-decoration: none; font-weight: 400;">=E2=86=92</a></p>
+  </td>
+      </tr>
+    </tbody></table>
+ =20
+          </div>
+          <!--[if !true]><! -->
+      </div>
+        <!-- <![endif]--><!--[if true]></td>
+      <td style=3D"width: 0;"></td><td></td></tr>
+  </table>
+  <![endif]-->
+ =20
+          </div>
+         =20
+     =20
+       =20
+     =20
+ =20
+ =20
+   =20
+          </div>
+          <!--[if !true]><! --></div>
+     =20
+        <!-- <![endif]--><!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+ =20
+   =20
+          </div>
+          <!--[if !true]><! --></div>
+      </div>
+        <!-- <![endif]--><!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+  </div>
+ =20
+  <div>
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td></td><td style=3D"width: 600px; background: #fafafa; padding: 8px=
+ 24px 24px;">
+        <![endif]--><!--[if !true]><! --><div style=3D"max-width: 600px; ma=
+rgin-left: auto; margin-right: auto;">
+        <div style=3D"background: #fafafa;">
+          <!-- <![endif]--><div style=3D"padding: 8px 16px 24px; overflow: =
+auto;" class=3D"c1rnacrt">
+           =20
+     =20
+   =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%;"
+  >
+    <tr>
+      <td style=3D"background: #191919; padding: 24px 24px 40px;">
+        <![endif]--><!--[if !true]><! -->
+        <div style=3D"background: #191919; border-radius: 24px;">
+          <!-- <![endif]--><div style=3D"padding: 24px 16px 40px; overflow:=
+ auto;" class=3D"crshkmt">
+           =20
+      <!-- x-wrap adds half its gap (8px) above and below the icons, and it=
+s row is one inherited line tall. The 18/1 box pins the row to the 18px ico=
+ns,
+           so the top padding (24 + 8 =3D Figma's 32) and this 16px margin =
+(8 + 16 =3D Figma's 24 to the text) come out exact.
+           With the icons off, the top padding is 32 instead. -->
+     =20
+  <!--[if true]><table
+    role=3D"none"
+    class=3D"mso"
+    align=3D"left"
+    style=3D"width: 100%; margin-top: 0; margin-bottom: 16px;"
+  >
+    <tr>
+      <td style=3D"width: 0;"></td><td >
+        <![endif]--><!--[if !true]><! --><div style=3D"margin: 0 0 16px;">
+       =20
+          <!-- <![endif]--><div style=3D"font-size: 18px; line-height: 1; o=
+verflow: auto;">
+           =20
+       =20
+ =20
+   =20
+     =20
+       =20
+       =20
+          <div style=3D"font-size: 0; mso-line-height-alt: 100%; text-align=
+: center; overflow: auto;">
+           =20
+         =20
+  <span style=3D"display: inline-block; vertical-align: middle; margin: 8px=
+ 8px; font-size: 16px;" class=3D"covbl52"><!--[if mso]><i
+      hidden
+      style=3D"mso-font-width: 50%;"
+      >=E2=80=8B=E2=80=83</i
+    ><![endif]-->
+  <a href=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1l=
+anZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Imh0dHBzOi8vd3d3Lmx=
+pbmtlZGluLmNvbS9jb21wYW55L244bi8iLCJpbnRlcm5hbCI6ImEyZGEwNTk2MDVhNjhmMDFjN2=
+EzYmQwOSIsImxpbmtfaWQiOjExMn0/49b6784325d9bf6dc5900aa3cf5cc2d9f94571aab066b=
+97122b6dc4383acf4b1" style=3D"text-decoration: none; display: inline-block;=
+">
+     =20
+     =20
+       =20
+          <img class=3D"c1x30091" src=3D"https://userimg-assets.customeriom=
+ail.com/images/client-env-93474/Untitled%20design%20(44)_01JXAQ7RJWXBYP0KQ5=
+NTY2NHG9.png" alt=3D"LinkedIn" width=3D"18" style=3D"vertical-align: middle=
+; max-width: 100%; width: 18px; mso-line-height-alt: 150%;"/>
+       =20
+        </a><!--[if mso]><i
+      hidden
+      style=3D"mso-font-width: 50%;"
+      >=E2=80=8B=E2=80=83</i
+    ><![endif]--></span>
+ =20
+  <span style=3D"display: inline-block; vertical-align: middle; margin: 8px=
+ 8px; font-size: 16px;" class=3D"covbl52"><!--[if mso]><i
+      hidden
+      style=3D"mso-font-width: 50%;"
+      >=E2=80=8B=E2=80=83</i
+    ><![endif]-->
+  <a href=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1l=
+anZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Imh0dHBzOi8vZGlzY29=
+yZC5nZy9uOG4iLCJpbnRlcm5hbCI6ImEyZGEwNTk2MDVhNjhmMDFjN2EzYmQwOSIsImxpbmtfaW=
+QiOjE5NzN9/241525495468bed5223da013cd1c9d37716b975b3c4e6542a1db15c3318a9bb4=
+" style=3D"text-decoration: none; display: inline-block;">
+     =20
+     =20
+       =20
+          <img class=3D"c1x30091" src=3D"https://userimg-assets.customeriom=
+ail.com/images/client-env-93474/MailFooterLogosDiscord@2x_01JZ6C7CXVTG2PFKT=
+05M2EFDDQ.png" alt=3D"Discord" width=3D"18" style=3D"vertical-align: middle=
+; max-width: 100%; width: 18px; mso-line-height-alt: 150%;"/>
+       =20
+        </a><!--[if mso]><i
+      hidden
+      style=3D"mso-font-width: 50%;"
+      >=E2=80=8B=E2=80=83</i
+    ><![endif]--></span>
+ =20
+  <span style=3D"display: inline-block; vertical-align: middle; margin: 8px=
+ 8px; font-size: 16px;" class=3D"covbl52"><!--[if mso]><i
+      hidden
+      style=3D"mso-font-width: 50%;"
+      >=E2=80=8B=E2=80=83</i
+    ><![endif]-->
+  <a href=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1l=
+anZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Imh0dHBzOi8vd3d3Lnl=
+vdXR1YmUuY29tL2MvbjhuLWlvIiwiaW50ZXJuYWwiOiJhMmRhMDU5NjA1YTY4ZjAxYzdhM2JkMD=
+kiLCJsaW5rX2lkIjoxMjN9/fb9fe8cfb0aa572269183a1fb4a1858de295e741aefd15008b13=
+99e6a82372a8" style=3D"text-decoration: none; display: inline-block;">
+     =20
+     =20
+       =20
+          <img class=3D"c1x30091" src=3D"https://userimg-assets.customeriom=
+ail.com/images/client-env-93474/MailFooterLogosYouTube@2x_01JZ6C7CXV1TABTDY=
+V3CB6HXW3.png" alt=3D"YouTube" width=3D"18" style=3D"vertical-align: middle=
+; max-width: 100%; width: 18px; mso-line-height-alt: 150%;"/>
+       =20
+        </a><!--[if mso]><i
+      hidden
+      style=3D"mso-font-width: 50%;"
+      >=E2=80=8B=E2=80=83</i
+    ><![endif]--></span>
+ =20
+  <span style=3D"display: inline-block; vertical-align: middle; margin: 8px=
+ 8px; font-size: 16px;" class=3D"covbl52"><!--[if mso]><i
+      hidden
+      style=3D"mso-font-width: 50%;"
+      >=E2=80=8B=E2=80=83</i
+    ><![endif]-->
+  <a href=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1l=
+anZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Imh0dHBzOi8vZ2l0aHV=
+iLmNvbS9uOG4taW8vbjhuIiwiaW50ZXJuYWwiOiJhMmRhMDU5NjA1YTY4ZjAxYzdhM2JkMDkiLC=
+JsaW5rX2lkIjoyMn0/d2e3e23b6aeb984104b5a1b006932b4a199c3f3d49ef1dd73f6adc2c0=
+5b0401f" style=3D"text-decoration: none; display: inline-block;">
+     =20
+     =20
+       =20
+          <img class=3D"c1x30091" src=3D"https://userimg-assets.customeriom=
+ail.com/images/client-env-93474/MailFooterLogosGithub@2x_01JZ6C7CXT9RS5PQCN=
+9XCQ0V1S.png" alt=3D"GitHub" width=3D"18" style=3D"vertical-align: middle; =
+max-width: 100%; width: 18px; mso-line-height-alt: 150%;"/>
+       =20
+        </a><!--[if mso]><i
+      hidden
+      style=3D"mso-font-width: 50%;"
+      >=E2=80=8B=E2=80=83</i
+    ><![endif]--></span>
+ =20
+       =20
+          </div>
+         =20
+     =20
+       =20
+     =20
+ =20
+ =20
+     =20
+          </div>
+          <!--[if !true]><! -->
+      </div>
+        <!-- <![endif]--><!--[if true]></td>
+      <td style=3D"width: 0;"></td><td></td></tr>
+  </table>
+  <![endif]-->
+ =20
+  <p style=3D"color: #fafafa; font-size: 14px; line-height: 1.429; mso-line=
+-height-alt: 143%; font-family: Helvetica, Arial, sans-serif; text-align: c=
+enter; margin: 0 0 12px;">Automate without limits</p>
+ =20
+ =20
+  <p style=3D"color: #8f8f8f; font-size: 14px; line-height: 1.429; mso-line=
+-height-alt: 143%; font-family: Helvetica, Arial, sans-serif; text-align: c=
+enter; margin: 0 0 12px;"><a class=3D"inline-link-nb-link-muted-dark-m0mrea=
+" href=3D"https://email.news.n8n.io/e/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1lanZ=
+RbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09IiwiaHJlZiI6Imh0dHBzOi8vd3d3Lmdvb2=
+dsZS5jb20vbWFwcy9zZWFyY2gvP2FwaT0xXHUwMDI2cXVlcnk9bjhuJTIwR21iSCUyQyUyME5vd=
+mFsaXNzdHJhJUMzJTlGZSUyMDEwJTJDJTIwMTAxMTUlMjBCZXJsaW4lMkMlMjBHZXJtYW55Iiwi=
+aW50ZXJuYWwiOiJhMmRhMDU5NjA1YTY4ZjAxYzdhM2JkMDkiLCJsaW5rX2lkIjoxNDIwOX0/69c=
+aa5eccf94bb5f4d80dd70af18ad0127e531d6a57cbffac3fdcb0216a282fb" style=3D"col=
+or: #8f8f8f;
+font-weight: 400;
+text-decoration: underline">n8n GmbH, Novalisstra=C3=9Fe 10, 10115 Berlin, =
+Germany</a><br/>=C2=A92026 n8n GmbH, All rights reserved</p>
+ =20
+     =20
+ =20
+  <p style=3D"color: #8f8f8f; font-size: 14px; line-height: 1.429; mso-line=
+-height-alt: 143%; font-family: Helvetica, Arial, sans-serif; text-align: c=
+enter; margin: 0;"><a class=3D"inline-link-nb-link-muted-dark-m0mrea" href=
+=3D"https://email.news.n8n.io/deliveries/dgSi2gUDAMejvQnGo70JAaF909_ayclFU1=
+dkV7C66Q=3D=3D" style=3D"color: #8f8f8f;
+font-weight: 400;
+text-decoration: underline">View email in browser</a> =C2=B7 <a class=3D"in=
+line-link-nb-link-muted-dark-m0mrea" href=3D"https://email.news.n8n.io/mana=
+ge_subscription_preferences/dgSi2gUDAMejvQnGo70JAaF909_ayclFU1dkV7C66Q=3D=
+=3D" style=3D"color: #8f8f8f;
+font-weight: 400;
+text-decoration: underline">Subscription preferences</a> =C2=B7 <a class=3D=
+"inline-link-nb-link-muted-dark-m0mrea" href=3D"https://email.news.n8n.io/e=
+/c/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1lanZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2=
+UT09IiwiaHJlZiI6Imh0dHBzOi8vbjhuLmlvL2xlZ2FsL3ByaXZhY3kvIiwiaW50ZXJuYWwiOiJ=
+hMmRhMDU5NjA1YTY4ZjAxYzdhM2JkMDkiLCJsaW5rX2lkIjoxMDQ5OX0/bcf91c6181a6ff48fe=
+75f4c8dc7878780479423fd4b97030c657a657be8eee44" style=3D"color: #8f8f8f;
+font-weight: 400;
+text-decoration: underline">Privacy policy</a></p>
+ =20
+     =20
+ =20
+  <p style=3D"color: #8f8f8f; font-size: 14px; line-height: 1.429; mso-line=
+-height-alt: 143%; font-family: Helvetica, Arial, sans-serif; text-align: c=
+enter; margin: 12px 0 0;">This email was sent to <a class=3D"inline-link-nb=
+-link-muted-dark-m0mrea" href=3D"mailto:sarainspire05@gmail.com" style=3D"c=
+olor: #8f8f8f;
+font-weight: 400;
+text-decoration: underline">sarainspire05@gmail.com</a> because you opted i=
+n when you signed up for an n8n account, signed up through our website, or =
+signed up at an event.</p>
+ =20
+          </div>
+          <!--[if !true]><! --></div>
+     =20
+        <!-- <![endif]--><!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+ =20
+   =20
+          </div>
+          <!--[if !true]><! --></div>
+      </div>
+        <!-- <![endif]--><!--[if true]></td>
+      <td></td></tr>
+  </table>
+  <![endif]-->
+  </div>
+ =20
+ =20
+ =20
+
+       =20
+      </div>
+   =20
+  <img src=3D"https://email.news.n8n.io/e/o/eyJlbWFpbF9pZCI6ImRnU2kyZ1VEQU1=
+lanZRbkdvNzBKQWFGOTA5X2F5Y2xGVTFka1Y3QzY2UT09In0=3D" style=3D"height: 1px !=
+important; max-height: 1px !important; max-width: 1px !important; width: 1p=
+x !important; display: none !important;" alt=3D""/></body></html>
+--b068a759aae77acd1faaa0824d359a74df68fca0045ea33d9637dfa8ff30--

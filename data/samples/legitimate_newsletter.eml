@@ -1,0 +1,24 @@
+From: GitHub <noreply@github.com>
+To: ajay.vikram@example.com
+Subject: Your weekly digest for phishing-detection-soar
+Date: Fri, 07 Aug 2026 07:00:00 +0000
+Reply-To: noreply@github.com
+Return-Path: <noreply@github.com>
+Message-ID: <digest20260807@github.com>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=github.com; dkim=pass header.d=github.com; dmarc=pass
+Content-Type: text/plain; charset="utf-8"
+
+Hi Ajay,
+
+Here's your weekly activity digest for the repository phishing-detection-soar.
+
+This week:
+- 3 commits pushed to main
+- 1 pull request merged
+- 2 new issues opened
+
+View full activity: https://github.com/ajayvikram/phishing-detection-soar
+
+Thanks for using GitHub!
+
+The GitHub Team
